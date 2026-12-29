@@ -5,7 +5,7 @@
 window.__AIJC_SEARCH_FALLBACK__ = {
   "meta": {
     "siteName": "AI价差",
-    "mainSiteUrl": "https://18513071183.github.io/ai-price-compare-site/",
+    "mainSiteUrl": "https://quotawatch.github.io/ai-price-compare-site/",
     "verifiedAt": "2026-12-29",
     "usdToCnyRate": 7.25,
     "totalPlans": 26,
