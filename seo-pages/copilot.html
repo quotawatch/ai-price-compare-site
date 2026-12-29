@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Copilot 官方价格与苹果内购限制对比（Pro $10 / Pro+ $39 / Max $100）— AI价差</title>
+  <meta name="description" content="2026年12月29日核验 GitHub Copilot 官方价格：Pro $10（含 1,500 AI Credits）、Pro+ $39（含 7,000 Credits）、Max $100（含 20,000 Credits），对比网页版与 GitHub Mobile iOS 内购区别、学生免费认证及每月 1 日额度重置机制。">
+  <meta name="keywords" content="GitHub Copilot价格,Copilot Pro 10美元,Copilot Pro+ 39美元,Copilot Max 100,GitHub AI Credits重置,Copilot学生免费,AI价差">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F8FAFC">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#090D16">
+
+  <link rel="canonical" href="https://18513071183.github.io/ai-price-compare-site/seo-pages/copilot.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="AI价差">
+  <meta property="og:title" content="GitHub Copilot 官方价格与网页 vs 苹果内购对比 — AI价差">
+  <meta property="og:description" content="Copilot Pro $10、Pro+ $39、Max $100 全档位官方定价与 AI Credits 月度重置解析，附 iOS 内购无法加购超额 Credits 的避坑提醒。">
+  <meta property="og:url" content="https://18513071183.github.io/ai-price-compare-site/seo-pages/copilot.html">
+  <meta property="og:image" content="https://18513071183.github.io/ai-price-compare-site/og-cover.svg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GitHub Copilot 官方价格与苹果内购对比 — AI价差">
+  <meta name="twitter:description" content="Copilot Pro $10 / Pro+ $39 / Max $100 官方比价、AI Credits 重置与官方学生免费政策。">
+  <meta name="twitter:image" content="https://18513071183.github.io/ai-price-compare-site/og-cover.svg">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563EB'/%3E%3Cpath d='M16 42L28 22L36 33L48 18' stroke='%23FFF' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Cpath d='M40 18H48V26' stroke='%23FFF' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./seo-category.css">
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('aijiacha-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://18513071183.github.io/ai-price-compare-site/seo-pages/copilot.html#webpage",
+        "url": "https://18513071183.github.io/ai-price-compare-site/seo-pages/copilot.html",
+        "name": "GitHub Copilot 官方价格与苹果内购限制对比 — AI价差",
+        "dateModified": "2026-12-29",
+        "inLanguage": "zh-CN"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "AI价差首页", "item": "https://18513071183.github.io/ai-price-compare-site/" },
+          { "@type": "ListItem", "position": 2, "name": "Copilot 官方比价", "item": "https://18513071183.github.io/ai-price-compare-site/seo-pages/copilot.html" }
+        ]
+      },
+      {
+        "@type": "Product",
+        "name": "GitHub Copilot 官方个人订阅",
+        "brand": { "@type": "Brand", "name": "GitHub" },
+        "category": "Developer AI Subscription",
+        "description": "GitHub Copilot Pro、Pro+ 与 Max 官方网页版与 GitHub Mobile iOS 内购价格及 AI Credits 规则对比（核验日期 2026-12-29）。",
+        "offers": [
+          { "@type": "Offer", "name": "GitHub Copilot Pro（官网/美区苹果月付）", "price": "10.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://github.com/features/copilot/plans" },
+          { "@type": "Offer", "name": "GitHub Copilot Pro+（官网/美区苹果月付）", "price": "39.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://github.com/features/copilot/plans" },
+          { "@type": "Offer", "name": "GitHub Copilot Max（官网月付）", "price": "100.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://github.com/features/copilot/plans" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "GitHub Copilot Pro 和 Pro+ 在苹果 App Store 与官网价格一样，为什么还是更推荐官网？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "虽然美区 GitHub Mobile iOS 内购与官网同为 $10/月（Pro）和 $39/月（Pro+），但 GitHub 官方明确说明：通过苹果内购订阅的账号无法单独追加购买超额 GitHub AI Credits，也无法使用网页端灵活的预算上限设置。因此官网直订体验更完整。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "GitHub Copilot 的 AI Credits 是怎么算的？代码补全消耗 Credits 吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2026 年升级后的 GitHub AI Credits 按 1 Credit = $0.01 计算：Pro 每月含 1,500 Credits（价值 $15），Pro+ 含 7,000 Credits（价值 $70），Max 含 20,000 Credits。付费档位的不限次行内代码补全与编辑建议不消耗 AI Credits，仅对话、云端功能与 Agent 调用按 token 扣减。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "在校学生如何免费合法使用 GitHub Copilot Pro？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "符合条件的高校在校学生、教师及热门开源项目维护者，可通过 GitHub Education 官方认证免费激活 Copilot Pro，完全合规安全，无需任何第三方代充。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "GitHub Copilot 还有年付折扣吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "转向按月计量的 AI Credits 体系后，新开通的个人订阅主要按自然月循环计费；此前已锁定旧版年付的老用户可沿用至当期年付结束。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "GitHub Copilot 每月什么时候重置额度？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GitHub Copilot 的月度基础与弹性 AI Credits 随每个自然月计费周期自动刷新重置，当月未用完的赠送额度不结转至下月。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header__inner">
+      <a href="../index.html" class="brand" aria-label="返回 AI价差首页">
+        <svg class="brand__logo" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#2563EB"/>
+          <path d="M16 42L28 22L36 33L48 18" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M40 18H48V26" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="16" y="47" width="32" height="4" rx="2" fill="#BAE6FD"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">AI价差</span>
+          <span class="brand__tag">Copilot 专页</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="页内导航">
+        <a href="../index.html" class="nav-link">首页比价</a>
+        <a href="#pricing-table" class="nav-link">官方价格表</a>
+        <a href="#spread-compare" class="nav-link">网页 vs 苹果</a>
+        <a href="#deals-quota" class="nav-link">学生免费与重置</a>
+        <a href="#faq" class="nav-link">常见问题</a>
+      </nav>
+
+      <div class="header__controls">
+        <button id="theme-toggle" type="button" class="icon-pill" aria-label="切换深色或浅色主题">
+          <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+          <span id="theme-toggle-text">浅色</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="面包屑导航">
+          <a href="../index.html">首页（占位链接）</a>
+          <span class="breadcrumb__sep">/</span>
+          <span>品类官方比价</span>
+          <span class="breadcrumb__sep">/</span>
+          <span aria-current="page">Copilot</span>
+        </nav>
+
+        <div class="trust-pill">仅收录 GitHub 官网与正规苹果 App Store 价格 · 拒绝代充、成品号、卡密</div>
+        <h1 class="hero__title">GitHub Copilot 官方价格与苹果内购差异对比</h1>
+        <p class="hero__lead">
+          GitHub Copilot 个人版已全面过渡至按月发放 <strong>GitHub AI Credits</strong> 体系：Pro $10/月（含价值 $15 的 1,500 Credits）、Pro+ $39/月（含价值 $70 的 7,000 Credits）、Max $100/月（20,000 Credits），且认证学生可官方免费用 Pro。
+        </p>
+
+        <div class="hero__meta">
+          <span class="tabular">核验日期：2026-12-29</span>
+          <span>官方来源：<a href="https://github.com/features/copilot/plans" target="_blank" rel="noopener noreferrer">GitHub Copilot 官方方案页 ↗</a></span>
+        </div>
+
+        <div class="summary-grid">
+          <div class="summary-card">
+            <div class="summary-card__label">Copilot Pro</div>
+            <div class="summary-card__value tabular">$10 /月</div>
+            <div class="summary-card__sub">含 1,500 AI Credits + 无限补全</div>
+          </div>
+          <div class="summary-card">
+            <div class="summary-card__label">Copilot Pro+</div>
+            <div class="summary-card__value tabular">$39 /月</div>
+            <div class="summary-card__sub">含 7,000 AI Credits（值 $70）</div>
+          </div>
+          <div class="summary-card">
+            <div class="summary-card__label">Copilot Max</div>
+            <div class="summary-card__value tabular">$100 /月</div>
+            <div class="summary-card__sub">含 20,000 月度 AI Credits</div>
+          </div>
+          <div class="summary-card">
+            <div class="summary-card__label">官方教育福利</div>
+            <div class="summary-card__value">$0 免费</div>
+            <div class="summary-card__sub">认证学生 / 教师享 Pro</div>
+          </div>
+        </div>
+
+        <section class="muse-banner" aria-label="Muse 专属邀请码">
+          <div class="muse-banner__content">
+            <div class="muse-banner__badges">
+              <span class="pill pill--brand">官方合作福利 · 站长推荐</span>
+              <span class="pill pill--amber">加入 48 小时内在设置里兑换</span>
+            </div>
+            <div class="muse-banner__headline">
+              <h2 class="muse-banner__title">Muse 邀请码</h2>
+              <button type="button" class="code-chip" data-copy-code="6PB1R2" title="点击复制邀请码 6PB1R2">
+                <span class="code-chip__val">6PB1R2</span>
+                <span class="code-chip__hint">点此复制</span>
+              </button>
+            </div>
+            <p class="muse-banner__desc">使用 Muse 邀请码 <strong>6PB1R2</strong>，加入 48 小时内在「设置」里兑换即可激活官方邀请福利。</p>
+          </div>
+          <div class="muse-banner__actions">
+            <button type="button" class="btn btn--primary" data-copy-code="6PB1R2">复制邀请码 6PB1R2</button>
+            <a href="https://example.com/partner/muse?invite=6PB1R2" target="_blank" rel="sponsored noopener noreferrer" class="btn btn--outline">前往 Muse 官网（推广位占位）↗</a>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section id="pricing-table" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">OFFICIAL PRICING TABLE</div>
+          <h2 class="section-title">GitHub Copilot 各套餐官方价格表</h2>
+          <p class="section-desc">按月价升序展示；Copilot Max 在苹果内购中未单独公开定价，如实标注「未公开」。</p>
+        </div>
+
+        <div class="table-card">
+          <div class="table-scroll">
+            <table class="price-table">
+              <thead>
+                <tr>
+                  <th>套餐档位</th>
+                  <th>官方网页版月价</th>
+                  <th>苹果 App 版月价（美区）</th>
+                  <th>价差百分比</th>
+                  <th>更便宜 / 推荐渠道</th>
+                  <th>年付说明</th>
+                  <th>每月 AI Credits 与核心权益</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="plan-cell__name">Copilot Free</span><span class="plan-cell__tag">免费入门</span></td>
+                  <td class="tabular price-strong">$0</td>
+                  <td class="tabular">$0</td>
+                  <td class="tabular"><span class="pill pill--neutral">0%</span></td>
+                  <td>均免费</td>
+                  <td class="price-muted">不适用</td>
+                  <td>基础限额代码补全与对话体验</td>
+                </tr>
+                <tr>
+                  <td><span class="plan-cell__name">GitHub Copilot Pro</span><span class="plan-cell__tag">个人高性价比</span></td>
+                  <td class="tabular price-strong">$10.00 /月</td>
+                  <td class="tabular">$10.00 /月</td>
+                  <td class="tabular"><span class="pill pill--neutral">0%</span></td>
+                  <td><strong>推荐 GitHub 官网</strong>（iOS 不支持加购超额 Credits）</td>
+                  <td class="price-muted">新版以按月循环计费为主（老户保留旧年付）</td>
+                  <td>不限次补全 + 1,500 月度 Credits（1,000 基础 + 500 弹性）</td>
+                </tr>
+                <tr>
+                  <td><span class="plan-cell__name">GitHub Copilot Pro+</span><span class="plan-cell__tag">重度开发主力</span></td>
+                  <td class="tabular price-strong">$39.00 /月</td>
+                  <td class="tabular">$39.00 /月</td>
+                  <td class="tabular"><span class="pill pill--neutral">0%</span></td>
+                  <td><strong>推荐 GitHub 官网</strong>（支持预算上限与加购）</td>
+                  <td class="price-muted">按自然月循环计费</td>
+                  <td>不限次补全 + 7,000 月度 Credits（3,900 基础 + 3,100 弹性）</td>
+                </tr>
+                <tr>
+                  <td><span class="plan-cell__name">GitHub Copilot Max</span><span class="plan-cell__tag">高频 Agent 档</span></td>
+                  <td class="tabular price-strong">$100.00 /月</td>
+                  <td class="price-muted">未公开</td>
+                  <td><span class="pill pill--neutral">未公开</span></td>
+                  <td><strong>推荐 GitHub 官网</strong></td>
+                  <td class="price-muted">按自然月循环计费</td>
+                  <td>不限次补全 + 20,000 月度 AI Credits</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-foot">
+            <span>来源：<a href="https://github.com/features/copilot/plans" target="_blank" rel="noopener noreferrer">GitHub Copilot 官方定价页</a> &amp; GitHub Mobile 订阅文档</span>
+            <span class="tabular">人工核验日期：2026-12-29</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="spread-compare" class="section section--tinted">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow section-eyebrow--emerald">WEB VS APPLE APP STORE</div>
+          <h2 class="section-title">Copilot 网页版 vs 苹果内购：同价但功能受限</h2>
+          <p class="section-desc">虽然美区标价一致（价差 0%），但 GitHub 官方文档明确指出苹果内购存在配额扩展限制。</p>
+        </div>
+
+        <div class="spread-grid">
+          <article class="spread-card">
+            <div class="spread-card__head">
+              <h3 class="spread-card__title">Copilot Pro / Pro+ 渠道对比</h3>
+              <span class="pill pill--neutral tabular">美区价差 0%</span>
+            </div>
+            <div class="price-compare">
+              <div class="price-box price-box--winner">
+                <div class="price-box__label"><span>GitHub 官网</span><span class="pill pill--emerald">强烈推荐</span></div>
+                <div class="price-box__num tabular">$10 / $39</div>
+                <div class="price-box__sub">支持按需加购超额 Credits 与预算封顶</div>
+              </div>
+              <div class="price-box">
+                <div class="price-box__label"><span>GitHub Mobile iOS</span></div>
+                <div class="price-box__num tabular">$10 / $39</div>
+                <div class="price-box__sub">不可直接购买额外 Credits</div>
+              </div>
+            </div>
+            <div class="spread-meta">
+              <div class="spread-meta__row">
+                <span class="spread-meta__key">推荐渠道</span>
+                <span class="spread-meta__val spread-meta__val--save">GitHub.com 官网直订（官方同样建议网页管理账单）</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="spread-card">
+            <div class="spread-card__head">
+              <h3 class="spread-card__title">Copilot Max（$100/月）渠道对比</h3>
+              <span class="pill pill--neutral">苹果价未公开</span>
+            </div>
+            <div class="price-compare">
+              <div class="price-box price-box--winner">
+                <div class="price-box__label"><span>GitHub 官网</span><span class="pill pill--emerald">官方直达</span></div>
+                <div class="price-box__num tabular">$100 /月</div>
+                <div class="price-box__sub">含 20,000 Credits（价值 $200）</div>
+              </div>
+              <div class="price-box">
+                <div class="price-box__label"><span>苹果 App Store</span></div>
+                <div class="price-box__num tabular">未公开</div>
+                <div class="price-box__sub">未明确公示独立 Max 内购价</div>
+              </div>
+            </div>
+            <div class="spread-meta">
+              <div class="spread-meta__row">
+                <span class="spread-meta__key">额度性价比</span>
+                <span class="spread-meta__val spread-meta__val--save">三大付费档内置 Credits 均显著高于实付美元数</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="deals-quota" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow section-eyebrow--violet">DEALS &amp; QUOTA UPDATES</div>
+          <h2 class="section-title">Copilot 官方免费福利与月度重置机制</h2>
+        </div>
+
+        <div class="dual-grid">
+          <article class="info-card">
+            <div class="info-card__top">
+              <span class="pill pill--amber">当前官方优惠</span>
+              <span class="pill pill--emerald">认证免费</span>
+            </div>
+            <h3 class="info-card__title">GitHub Education 学生 / 教师 &amp; 开源维护者免费用 Pro</h3>
+            <p class="info-card__body">
+              经审核通过的高校在校学生、教职员工及符合条件的知名开源项目维护者，可通过 GitHub 官方教育/开源通道免费获得 Copilot Pro 权限（立省 $120/年），100% 正规官方通道。
+            </p>
+            <div class="info-card__foot">
+              <a href="https://github.com/features/copilot/plans" target="_blank" rel="noopener noreferrer">查看 GitHub 官方资格说明 ↗</a>
+              <span class="tabular">核验 2026-12-29</span>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <div class="info-card__top">
+              <span class="pill pill--brand">额度动态 · 按月重置 + 弹性加量</span>
+              <span class="tabular price-muted">核验 2026-12-29</span>
+            </div>
+            <h3 class="info-card__title">AI Credits 每月重置，内置高额弹性加量</h3>
+            <p class="info-card__body">
+              新计费体系下，付费用户每月自动重置基础与弹性两档 Credits（Pro 送 500 弹性达 $15 价值；Pro+ 送 3,100 弹性达 $70 价值），且编辑器内不限次代码补全与 Next Edit 建议完全不扣减 Credits。
+            </p>
+            <div class="info-card__foot">
+              <a href="https://github.com/features/copilot/plans" target="_blank" rel="noopener noreferrer">来源：GitHub Copilot 官方文档 ↗</a>
+              <span class="tabular">核验 2026-12-29</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section--tinted">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">FAQ</div>
+          <h2 class="section-title">GitHub Copilot 官方订阅常见问题（5 问）</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-item__q">1. 为什么同样是 $10/月，更推荐在 GitHub 官网而不是 iOS App 内购？</summary>
+            <p class="faq-item__a">GitHub 官方文档明确指出，通过 iOS App Store 订阅的 Copilot 账号无法单独加购超额 AI Credits，也不能灵活配置月度预算上限；而通过 GitHub.com 官网直订既同价又支持完整账单与超额管理。</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__q">2. GitHub AI Credits 是怎么扣费的？写代码补全会扣吗？</summary>
+            <p class="faq-item__a">1 Credit = $0.01，仅对话、云端 Agent 与高阶模型推理按 token 消耗扣减；付费档位的行内代码补全和 Next Edit 建议完全不限量且不扣 Credits。</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__q">3. 个人开发者选 Copilot Pro（$10）还是 Pro+（$39）？</summary>
+            <p class="faq-item__a">日常以代码补全加轻量问答为主选 $10/月的 Pro（含 $15 等值 Credits）非常超值；重度依赖 Agent 自动化编程与前沿推理模型建议选 $39/月的 Pro+（含 $70 等值 Credits）。</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__q">4. 学生免费认证需要绑定代充或第三方工具吗？</summary>
+            <p class="faq-item__a">绝对不需要。直接用本人真实校园邮箱或官方认可的在读证明在 GitHub Education 官网提交审核即可，切勿购买来路不明的成品学生号。</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__q">5. 当月没用完的 GitHub AI Credits 会累积到下个月吗？</summary>
+            <p class="faq-item__a">套餐内包含的基础与弹性 AI Credits 按自然月计费周期清零重置，不结转到下一个计费月。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">EXPLORE MORE</div>
+          <h2 class="section-title">对比其他 7 个海外 AI 会员官方价格</h2>
+        </div>
+
+        <div class="related-grid">
+          <a href="../index.html" class="related-card related-card--home">
+            <span class="related-card__name">← 返回 AI价差首页</span>
+            <span class="related-card__desc">查看全站官方套餐汇总（首页占位链接）</span>
+          </a>
+          <a href="./chatgpt.html" class="related-card">
+            <span class="related-card__name">ChatGPT 官方比价</span>
+            <span class="related-card__desc">Go $8 / Plus $20 / Pro $100~$500</span>
+          </a>
+          <a href="./claude.html" class="related-card">
+            <span class="related-card__name">Claude 官方比价</span>
+            <span class="related-card__desc">Max 网页 $100 vs 苹果 $124.99（+25%）</span>
+          </a>
+          <a href="./gemini.html" class="related-card">
+            <span class="related-card__name">Gemini 官方比价</span>
+            <span class="related-card__desc">Google AI Plus $4.99 / Pro $19.99</span>
+          </a>
+          <a href="./grok.html" class="related-card">
+            <span class="related-card__name">Grok 官方比价</span>
+            <span class="related-card__desc">Plus $8 / Premium $30 / Super $100</span>
+          </a>
+          <a href="./cursor.html" class="related-card">
+            <span class="related-card__name">Cursor 官方比价</span>
+            <span class="related-card__desc">Super/Ultra 苹果贵 +30%，年付省 16.7%</span>
+          </a>
+          <a href="./perplexity.html" class="related-card">
+            <span class="related-card__name">Perplexity 官方比价</span>
+            <span class="related-card__desc">Pro $20（年付 $200）/ Max $200</span>
+          </a>
+          <a href="./kimi.html" class="related-card">
+            <span class="related-card__name">Kimi 官方比价</span>
+            <span class="related-card__desc">国际版 $19 起 &amp; 国内版 ¥49 起</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div>
+        <strong>AI价差 · GitHub Copilot 官方比价专页</strong>
+        <p class="footer__disclaimer">免责声明：本页价格核验自 GitHub 官网与公开订阅文档（核验日期 2026-12-29），未明确公开的苹果内购档位已标注「未公开」。仅做官方/正规渠道，拒绝代充、成品号与卡密。</p>
+      </div>
+      <div class="footer__meta">
+        <div class="footer__links">
+          <a href="../index.html">首页（占位）</a>
+          <a href="./cursor.html">Cursor</a>
+          <a href="./claude.html">Claude</a>
+          <a href="./chatgpt.html">ChatGPT</a>
+          <a href="../sitemap-seo.xml">Sitemap</a>
+        </div>
+        <p class="footer__copy">© 2026 AI价差 · 核验日期 2026-12-29</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <script src="./seo-category.js" defer></script>
+</body>
+</html>

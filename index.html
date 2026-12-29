@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI价差 — 海外AI会员官方比价、苹果内购价差与额度重置动态</title>
+  <meta name="description" content="AI价差是专注海外 AI 会员官方/正规渠道的中文比价站，实时对比 ChatGPT、Claude、Gemini、Grok、Cursor、Perplexity、Copilot、Kimi 的网页版与苹果 App Store 内购价差、年付省钱方案、官方限时优惠及额度重置/翻倍动态。拒绝代充、成品号与卡密。">
+  <meta name="keywords" content="AI价差,AI会员比价,ChatGPT Plus价格,Claude Max苹果税,Claude Pro年付,Google AI Pro,Grok Premium,Cursor价格,额度重置,海外AI官方订阅">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F8FAFC">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#090D16">
+
+  <!-- 请在上线部署时将以下域名替换为你自己的正式域名 -->
+  <link rel="canonical" href="https://aijiacha.example.com/">
+
+  <!-- Open Graph / 社交分享元数据 -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="AI价差">
+  <meta property="og:title" content="AI价差 — 海外AI会员官方比价、苹果税价差与额度重置动态">
+  <meta property="og:description" content="只做官方/正规渠道价格对比：并排查看网页版 vs 苹果 App 内购价差、年付省多少，追踪 Antigravity Gemini、Claude、Codex 额度重置与官方优惠。">
+  <meta property="og:url" content="https://aijiacha.example.com/">
+  <meta property="og:image" content="https://aijiacha.example.com/og-cover.svg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI价差 — 海外AI会员官方比价站">
+  <meta name="twitter:description" content="海外 AI 会员网页版 vs 苹果内购官方价差、年付折扣与额度重置动态。拒绝代充、成品号、卡密。">
+  <meta name="twitter:image" content="https://aijiacha.example.com/og-cover.svg">
+
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+
+  <!-- 防止深浅色主题首屏闪烁 -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('aijiacha-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+
+  <!-- 结构化数据 (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://aijiacha.example.com/#website",
+          "name": "AI价差",
+          "alternateName": "AI Price Spread",
+          "url": "https://aijiacha.example.com/",
+          "inLanguage": "zh-CN",
+          "description": "聚合海外 AI 会员官方价格、网页版与苹果 App 内购价差、官方优惠与额度重置动态的中文比价站。只做官方与正规渠道价格。"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://aijiacha.example.com/#webpage",
+          "url": "https://aijiacha.example.com/",
+          "name": "AI价差 — 海外AI会员官方比价、苹果内购价差与额度重置动态",
+          "isPartOf": { "@id": "https://aijiacha.example.com/#website" },
+          "dateModified": "2026-12-29",
+          "inLanguage": "zh-CN"
+        },
+        {
+          "@type": "ItemList",
+          "name": "海外 AI 会员官方套餐价格对比",
+          "itemListOrder": "https://schema.org/ItemListOrderAscending",
+          "numberOfItems": 16,
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "Product",
+                "name": "Google AI Plus",
+                "brand": { "@type": "Brand", "name": "Google Gemini" },
+                "offers": { "@type": "Offer", "price": "4.99", "priceCurrency": "USD", "url": "https://one.google.com/about/google-ai-plans/" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "Product",
+                "name": "Google AI Pro",
+                "brand": { "@type": "Brand", "name": "Google Gemini" },
+                "offers": { "@type": "Offer", "price": "19.99", "priceCurrency": "USD", "url": "https://one.google.com/about/google-ai-plans/" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "Product",
+                "name": "ChatGPT Plus",
+                "brand": { "@type": "Brand", "name": "OpenAI" },
+                "offers": { "@type": "Offer", "price": "20.00", "priceCurrency": "USD", "url": "https://openai.com/chatgpt/pricing/" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "Product",
+                "name": "Claude Pro",
+                "brand": { "@type": "Brand", "name": "Anthropic" },
+                "offers": { "@type": "Offer", "price": "20.00", "priceCurrency": "USD", "url": "https://claude.ai/pricing" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "Product",
+                "name": "Cursor Pro",
+                "brand": { "@type": "Brand", "name": "Cursor" },
+                "offers": { "@type": "Offer", "price": "20.00", "priceCurrency": "USD", "url": "https://cursor.com/pricing" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "item": {
+                "@type": "Product",
+                "name": "Grok Premium (SuperGrok)",
+                "brand": { "@type": "Brand", "name": "xAI" },
+                "offers": { "@type": "Offer", "price": "30.00", "priceCurrency": "USD", "url": "https://grok.com/" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "item": {
+                "@type": "Product",
+                "name": "Claude Max (5x)",
+                "brand": { "@type": "Brand", "name": "Anthropic" },
+                "offers": [
+                  { "@type": "Offer", "name": "官方网页版", "price": "100.00", "priceCurrency": "USD", "url": "https://claude.ai/pricing" },
+                  { "@type": "Offer", "name": "苹果 App Store 内购", "price": "124.99", "priceCurrency": "USD", "url": "https://claude.ai/pricing" }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "为什么同一个海外 AI 会员，网页版和苹果 App 版价格不一样？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "通过苹果 App Store 订阅时，部分 AI 厂商会将苹果应用内购佣金（常见 15%~30%）及地区税费档位计入售价，例如 Claude Max 网页版 $100/月而苹果内购为 $124.99/月，高出约 25%。通过官网直购通常更划算。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "AI价差是否提供代充、成品号、拼车或卡密？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "绝不提供。AI价差坚持只收录各 AI 厂商官网直充及正规应用商店的公开官方价格与活动信息，不展示任何代充、成品号、共享号或非正规卡密渠道。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "网站上的官方价格与额度动态多久核验一次？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "每一条套餐价格、限时优惠与额度动态均标注官方来源链接与核验日期（verifiedAt），由 data.json 统一维护，重大调价或假期额度变动后会第一时间核验更新。"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <!-- file:// 直接双击打开时的友好提示栏（HTTP/部署环境默认隐藏） -->
+  <div id="local-file-banner" class="local-banner" hidden>
+    <div class="container local-banner__inner">
+      <div class="local-banner__text">
+        <strong>本地文件直开预览模式：</strong>
+        <span>浏览器安全策略限制 <code>file://</code> 直接读取 <code>data.json</code>，当前展示同步内置快照。修改 <code>data.json</code> 后推荐使用本地服务器打开，或直接手动载入：</span>
+      </div>
+      <div class="local-banner__actions">
+        <label class="btn btn--xs btn--outline" for="manual-json-input">载入本地 data.json</label>
+        <input id="manual-json-input" type="file" accept=".json,application/json" hidden>
+        <button id="dismiss-local-banner" type="button" class="btn btn--xs btn--ghost" aria-label="关闭提示">知道了</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 顶部导航 -->
+  <header class="site-header">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="AI价差 首页">
+        <img src="./favicon.svg" alt="" width="30" height="30" class="brand__icon">
+        <span class="brand__text">
+          <span class="brand__name">AI价差</span>
+          <span class="brand__tag">官方比价</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="页面导航">
+        <a href="#quota-section" class="nav-link">额度动态</a>
+        <a href="#deals-section" class="nav-link">今日优惠</a>
+        <a href="#plans-section" class="nav-link">官方比价</a>
+        <a href="#subscribe-section" class="nav-link">降价提醒</a>
+        <a href="./search-compare/index.html" class="nav-link">搜索对比</a>
+        <a href="./price-history/index.html" class="nav-link">价格历史</a>
+      </nav>
+
+      <div class="header__controls">
+        <button
+          id="currency-toggle"
+          type="button"
+          class="icon-pill"
+          aria-pressed="false"
+          title="切换是否显示人民币参考换算"
+        >
+          <span class="icon-pill__label">USD</span>
+        </button>
+
+        <button
+          id="theme-toggle"
+          type="button"
+          class="icon-pill"
+          aria-label="切换深色或浅色主题"
+          title="切换深色 / 浅色模式"
+        >
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+          <span id="theme-toggle-text" class="icon-pill__label">浅色</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 首屏紧凑概览 + 顶部四格数据 -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__top">
+          <div class="trust-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
+              <path d="m9 12 2 2 4-4"></path>
+            </svg>
+            <span id="official-only-notice">仅收录官方直购与正规应用商店价格 · 不含代充、成品号、卡密</span>
+          </div>
+          <h1 class="hero__title">海外 AI 会员官方比价，一眼避开苹果内购溢价</h1>
+          <p class="hero__subtitle">
+            汇总主流海外 AI 服务的网页版与苹果 App 版官方定价、年付省钱幅度、限时优惠及免费额度重置动态。
+            <span class="hero__updated">最近核验：<time id="meta-last-updated">2026-12-29</time></span>
+          </p>
+        </div>
+
+        <!-- 顶部四格数据 -->
+        <div class="kpi-grid" aria-label="站点核心数据概览">
+          <a href="#plans-section" class="kpi-card">
+            <div class="kpi-card__head">
+              <span class="kpi-card__label">套餐总数</span>
+              <span class="kpi-dot kpi-dot--blue" aria-hidden="true"></span>
+            </div>
+            <div id="stat-total-plans" class="kpi-card__value tabular">--</div>
+            <div class="kpi-card__sub">官方正规订阅档位</div>
+          </a>
+
+          <a href="#plans-section" class="kpi-card">
+            <div class="kpi-card__head">
+              <span class="kpi-card__label">覆盖服务数</span>
+              <span class="kpi-dot kpi-dot--emerald" aria-hidden="true"></span>
+            </div>
+            <div id="stat-total-services" class="kpi-card__value tabular">--</div>
+            <div class="kpi-card__sub">海外主流 AI 平台</div>
+          </a>
+
+          <a href="#deals-section" class="kpi-card">
+            <div class="kpi-card__head">
+              <span class="kpi-card__label">今日优惠数</span>
+              <span class="kpi-dot kpi-dot--amber" aria-hidden="true"></span>
+            </div>
+            <div id="stat-total-deals" class="kpi-card__value tabular">--</div>
+            <div class="kpi-card__sub">官方折扣 · 带倒计时</div>
+          </a>
+
+          <a href="#quota-section" class="kpi-card">
+            <div class="kpi-card__head">
+              <span class="kpi-card__label">额度动态数</span>
+              <span class="kpi-dot kpi-dot--violet" aria-hidden="true"></span>
+            </div>
+            <div id="stat-total-quotas" class="kpi-card__value tabular">--</div>
+            <div class="kpi-card__sub">重置 / 翻倍 / 加量</div>
+          </a>
+        </div>
+
+        <!-- 显著位置：Muse 邀请码变现/推荐区 -->
+        <section id="muse-promo-slot" class="muse-banner" aria-label="Muse 专属邀请码推荐">
+          <!-- 由 app.js 从 data.json 渲染，同时保留默认语义骨架 -->
+          <div class="muse-banner__content">
+            <div class="muse-banner__badges">
+              <span class="pill pill--brand">官方邀请福利 · 站长推荐</span>
+              <span class="pill pill--amber">加入 48 小时内在设置里兑换</span>
+            </div>
+            <div class="muse-banner__headline">
+              <h2 class="muse-banner__title">Muse 邀请码</h2>
+              <button type="button" class="code-chip" data-copy-code="6PB1R2" title="点击复制邀请码 6PB1R2">
+                <span class="code-chip__val">6PB1R2</span>
+                <span class="code-chip__hint">点此复制</span>
+              </button>
+            </div>
+            <p class="muse-banner__desc">加入 48 小时内在设置里兑换，快速激活官方邀请福利。</p>
+          </div>
+          <div class="muse-banner__actions">
+            <button type="button" class="btn btn--primary" data-copy-code="6PB1R2">复制邀请码 6PB1R2</button>
+            <a href="https://example.com/partner/muse?invite=6PB1R2" target="_blank" rel="sponsored noopener noreferrer" class="btn btn--outline">
+              前往 Muse 官网（推广位占位）
+            </a>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- 额度动态 · 重置/翻倍/加量区 -->
+    <section id="quota-section" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>实时追踪</span>
+            </div>
+            <h2 class="section-title">额度动态 · 重置 / 翻倍 / 加量</h2>
+            <p class="section-desc">捕捉各平台官方周期重置、假期用量翻倍与临时加量窗口，及时安排高强度任务。</p>
+          </div>
+          <span id="quota-count-pill" class="section-meta-pill tabular">0 条生效中</span>
+        </div>
+
+        <div id="quota-grid" class="quota-grid" aria-live="polite">
+          <!-- 动态渲染 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 今日优惠区（带截止倒计时） -->
+    <section id="deals-section" class="section section--tinted">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow section-eyebrow--amber">
+              <span>限时直达</span>
+            </div>
+            <h2 class="section-title">今日优惠</h2>
+            <p class="section-desc">仅收录官网年付折扣、官方合作福利等正规活动，倒计时按秒实时更新。</p>
+          </div>
+          <span id="deals-count-pill" class="section-meta-pill tabular">0 项进行中</span>
+        </div>
+
+        <div id="deals-grid" class="deals-grid" aria-live="polite">
+          <!-- 动态渲染 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 官方套餐比价区 -->
+    <section id="plans-section" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow section-eyebrow--blue">
+              <span>网页直购 vs 苹果内购</span>
+            </div>
+            <h2 class="section-title">官方会员价格对比</h2>
+            <p class="section-desc">默认按月价从低到高排序，每张卡片并排展示网页版与苹果 App 版价格、价差百分比、更省渠道及年付节省额。</p>
+          </div>
+        </div>
+
+        <!-- 品类标签筛选 -->
+        <div class="filter-bar">
+          <div id="category-tabs" class="category-tabs" role="tablist" aria-label="AI 服务品类筛选">
+            <!-- 动态渲染 -->
+          </div>
+
+          <!-- 搜索、排序与快捷筛选 -->
+          <div class="toolbar">
+            <div class="search-box">
+              <svg class="search-box__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </svg>
+              <input
+                id="plan-search"
+                type="search"
+                class="search-box__input"
+                placeholder="搜索套餐名、渠道或权益，如 Claude Max、年付..."
+                aria-label="搜索套餐"
+              >
+            </div>
+
+            <div class="toolbar__right">
+              <label class="toggle-chip" for="spread-only-checkbox">
+                <input id="spread-only-checkbox" type="checkbox">
+                <span>只看有苹果溢价</span>
+              </label>
+
+              <div class="select-wrap">
+                <label for="plan-sort" class="sr-only">排序方式</label>
+                <select id="plan-sort" class="select-input">
+                  <option value="price-asc" selected>按月价升序（默认）</option>
+                  <option value="spread-desc">按苹果溢价降序</option>
+                  <option value="annual-save-desc">按年付省最多</option>
+                  <option value="price-desc">按月价降序</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="results-bar">
+            <span id="results-summary" class="results-bar__text">正在载入官方套餐数据...</span>
+            <button id="reset-filters-btn" type="button" class="link-btn" hidden>重置筛选</button>
+          </div>
+        </div>
+
+        <!-- 套餐卡片列表 -->
+        <div id="plans-grid" class="plans-grid" aria-live="polite">
+          <!-- 动态渲染 -->
+        </div>
+
+        <div id="plans-empty" class="empty-state" hidden>
+          <p class="empty-state__title">没有找到符合条件的官方套餐</p>
+          <p class="empty-state__desc">试试切换服务品类，或清空关键词与「只看有苹果溢价」筛选。</p>
+          <button id="empty-reset-btn" type="button" class="btn btn--outline">显示全部官方套餐</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 推广链接位占位区 -->
+    <section id="partners-section" class="section section--tinted">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">
+              <span>商业化预留位</span>
+            </div>
+            <h2 class="section-title">官方生态与推广链接位</h2>
+            <p class="section-desc">以下卡片均由 <code>data.json</code> 驱动，预留给官方邀请码、正规工具返佣与品牌活动直链（谢绝代充与灰产）。</p>
+          </div>
+        </div>
+
+        <div id="partners-grid" class="partners-grid">
+          <!-- 动态渲染 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 订阅提醒表单（占位不接后端） -->
+    <section id="subscribe-section" class="section">
+      <div class="container">
+        <div class="subscribe-card">
+          <div class="subscribe-card__info">
+            <span class="pill pill--brand">降价 &amp; 额度重置提醒</span>
+            <h2 class="subscribe-card__title">第一时间收到官方调价与翻倍通知</h2>
+            <p class="subscribe-card__desc">
+              当 ChatGPT、Claude、Gemini、Cursor 等出现官方降价、苹果税变化、假期翻倍或额度重置时发送精简邮件。无广告垃圾邮件，绝不推销非正规渠道。
+            </p>
+            <div class="subscribe-topics" role="group" aria-label="关注提醒类型">
+              <label class="topic-pill">
+                <input type="checkbox" name="topic" value="quota" checked>
+                <span>额度重置 / 翻倍</span>
+              </label>
+              <label class="topic-pill">
+                <input type="checkbox" name="topic" value="deal" checked>
+                <span>官方限时优惠</span>
+              </label>
+              <label class="topic-pill">
+                <input type="checkbox" name="topic" value="spread" checked>
+                <span>网页 / 苹果价差变动</span>
+              </label>
+            </div>
+          </div>
+
+          <form id="subscribe-form" class="subscribe-form" novalidate>
+            <label for="subscribe-email" class="sr-only">你的电子邮箱</label>
+            <div class="subscribe-form__row">
+              <input
+                id="subscribe-email"
+                name="email"
+                type="email"
+                class="text-input"
+                placeholder="输入你的常用邮箱，例如 name@example.com"
+                autocomplete="email"
+                required
+              >
+              <button type="submit" class="btn btn--primary">免费订阅提醒</button>
+            </div>
+            <p id="subscribe-feedback" class="subscribe-form__note" role="status" aria-live="polite">
+              占位表单（暂未接入后端发送服务）：提交后仅在本地浏览器演示校验与记录状态。
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 常见问题（辅助 SEO 与用户信任） -->
+    <section id="faq-section" class="section section--compact">
+      <div class="container">
+        <h2 class="section-title section-title--sm">关于「AI价差」与官方比价说明</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-item__q">为什么同一个海外 AI 会员，网页版和苹果 App 版价格不一样？</summary>
+            <p class="faq-item__a">苹果 App Store 会对应用内数字订阅收取渠道分成，同时采用固定的地区价格档位与含税策略。部分厂商（如 Claude Max、X Premium、Kimi 国际版等）会将这部分渠道成本体现在 iOS 售价中，导致苹果内购比网页版贵 15%~37.5%。若支持官网直订，通常优先推荐网页版。</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__q">为什么这里找不到「低价代充」「拼车共享号」或「礼品卡密」？</summary>
+            <p class="faq-item__a">「AI价差」定位为公开透明的官方比价工具，仅采集各 AI 厂商官网与正规应用商店的公开订阅价格，不出现任何代充、成品号、共享号、黑卡或非官方卡密信息，保障用户账号安全与数据合规。</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__q">数据如何更新？参考人民币汇率怎么算？</summary>
+            <p class="faq-item__a">全站套餐、今日优惠、额度动态与推广位全部由根目录的 <code>data.json</code> 单文件驱动，每条记录均标注官方来源与核验日期。点击页面右上角「USD」按钮可随时开启/关闭人民币参考换算（仅作估算，实际扣款以发卡行及官方实时汇率为准）。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <div class="footer__title">
+          <img src="./favicon.svg" alt="" width="22" height="22">
+          <strong>AI价差</strong>
+          <span class="footer__sep">·</span>
+          <span>海外 AI 会员官方比价站</span>
+        </div>
+        <p class="footer__disclaimer">
+          免责声明：本站展示价格均来自各服务官方公开页面与正规应用商店，不同国家/地区可能存在增值税（VAT）及汇率波动，请以订阅结算页最终显示金额为准。本站不提供任何代充、成品号或卡密服务。
+        </p>
+      </div>
+      <div class="footer__meta">
+        <div class="footer__links">
+          <a href="#quota-section">额度动态</a>
+          <a href="#deals-section">今日优惠</a>
+          <a href="#plans-section">官方比价</a>
+          <a href="./data.json" target="_blank" rel="noopener">查看 data.json</a>
+          <a href="./sitemap.xml" target="_blank" rel="noopener">Sitemap</a>
+        </div>
+        <p class="footer__copy">© 2026 AI价差 · 纯静态单页架构 · 最后数据核验：<span id="footer-last-updated">2026-12-29</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 全局轻提示 Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

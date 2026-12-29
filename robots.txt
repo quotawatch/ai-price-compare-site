@@ -1,0 +1,5 @@
+# 上线前请将 Sitemap 中的域名替换为你自己的正式域名
+User-agent: *
+Allow: /
+
+Sitemap: https://aijiacha.example.com/sitemap.xml

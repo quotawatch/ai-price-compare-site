@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude 官方价格与苹果税价差对比（Pro/Max 网页 $100 vs 苹果 $124.99）— AI价差</title>
+  <meta name="description" content="2026年12月29日核验 Anthropic Claude 官方订阅价格：Claude Pro 网页 $20/年付 $200（约 $17/月）vs 苹果年付 $214.99，Claude Max 网页 $100 vs 苹果 $124.99（贵 25%），Ultra/Max 20x 网页 $200 vs 苹果 $249.99，附 Claude 假期用量翻倍动态。">
+  <meta name="keywords" content="Claude价格,Claude Max苹果税,Claude Pro年付17美元,Claude 124.99,Claude假期用量翻倍,Anthropic官方比价,AI价差">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F8FAFC">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#090D16">
+
+  <link rel="canonical" href="https://18513071183.github.io/ai-price-compare-site/seo-pages/claude.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="AI价差">
+  <meta property="og:title" content="Claude 官方价格与苹果内购 25% 价差实测对比 — AI价差">
+  <meta property="og:description" content="Claude Max 网页 $100 vs 苹果 $124.99 立省 $24.99/月；Claude Pro 官网年付 $200（折合约 $17/月）比月付省 $40。含 Claude 假期用量翻倍动态。">
+  <meta property="og:url" content="https://18513071183.github.io/ai-price-compare-site/seo-pages/claude.html">
+  <meta property="og:image" content="https://18513071183.github.io/ai-price-compare-site/og-cover.svg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Claude 官方价格与苹果内购价差对比 — AI价差">
+  <meta name="twitter:description" content="Claude Pro 年付折合 $17/月，Claude Max 官网比苹果内购便宜 25%（年省近 $300）。">
+  <meta name="twitter:image" content="https://18513071183.github.io/ai-price-compare-site/og-cover.svg">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563EB'/%3E%3Cpath d='M16 42L28 22L36 33L48 18' stroke='%23FFF' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Cpath d='M40 18H48V26' stroke='%23FFF' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./seo-category.css">
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('aijiacha-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://18513071183.github.io/ai-price-compare-site/seo-pages/claude.html#webpage",
+        "url": "https://18513071183.github.io/ai-price-compare-site/seo-pages/claude.html",
+        "name": "Claude 官方价格与苹果税价差对比 — AI价差",
+        "dateModified": "2026-12-29",
+        "inLanguage": "zh-CN"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "AI价差首页", "item": "https://18513071183.github.io/ai-price-compare-site/" },
+          { "@type": "ListItem", "position": 2, "name": "Claude 官方比价", "item": "https://18513071183.github.io/ai-price-compare-site/seo-pages/claude.html" }
+        ]
+      },
+      {
+        "@type": "Product",
+        "name": "Claude 官方个人会员（Anthropic）",
+        "brand": { "@type": "Brand", "name": "Anthropic" },
+        "category": "AI Subscription",
+        "description": "Anthropic Claude Pro、Claude Max（5x）与 Claude Ultra / Max（20x）网页版与苹果 App Store 官方价差对比（核验日期 2026-12-29）。",
+        "offers": [
+          { "@type": "Offer", "name": "Claude Pro（官网月付）", "price": "20.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://claude.ai/pricing" },
+          { "@type": "Offer", "name": "Claude Pro（官网年付，折合约 $17/月）", "price": "200.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://claude.ai/pricing" },
+          { "@type": "Offer", "name": "Claude Pro（美区苹果 App Store 年付）", "price": "214.99", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://claude.ai/pricing" },
+          { "@type": "Offer", "name": "Claude Max 5x（官网月付）", "price": "100.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://claude.ai/pricing" },
+          { "@type": "Offer", "name": "Claude Max 5x（美区苹果 App Store 月付）", "price": "124.99", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://claude.ai/pricing" },
+          { "@type": "Offer", "name": "Claude Ultra / Max 20x（官网月付）", "price": "200.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://claude.ai/pricing" },
+          { "@type": "Offer", "name": "Claude Ultra / Max 20x（美区苹果 App Store 月付）", "price": "249.99", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://claude.ai/pricing" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "为什么 Claude Max 在苹果 App Store 要 $124.99，比网页版贵 25%？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "苹果 App Store 对应用内订阅收取平台佣金。Anthropic 在高阶套餐 Claude Max（$100）和 Ultra / Max 20x（$200）上将苹果渠道分成直接加到了 iOS 售价中，分别定为 $124.99 与 $249.99，因此网页直购每月立省 $24.99 至 $49.99。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "在 claude.ai 网页版开通的 Claude Pro 或 Max，可以在 iPhone App 上使用吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "完全可以。Claude 的会员权益绑定在你的 Anthropic 官方账号上，通过网页端直购后，在 iOS、iPadOS、macOS、Windows 客户端和 Claude Code 登录同一账号即可同步使用全部权益。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Claude Pro 年付折合 $17/月 具体怎么计费？比苹果年付便宜多少？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "官网年付一次性扣款 $200/年，平均约 $16.67/月（官网展示折合约 $17/月），比按月付 $20/月 全年省 $40（16.7%）；对比美区苹果 App Store 年付 $214.99，官网年付还可再省 $14.99（约 7.5% 价差）。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Claude 假期用量翻倍包含 Claude Code 吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "包含。Anthropic 在年末假期窗口为官方 Pro 与 Max 个人订阅用户开放的限时用量翻倍适用于网页端、桌面端以及 Claude Code，无需额外付费或申请。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "之前已经用苹果内购开了 Claude Max，怎么切回网页版省苹果税？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "先在 iPhone 的「设置 → Apple 账户 → 订阅」中取消 Claude 自动续费，等待当前苹果计费周期到期后，再登录 claude.ai 网页端使用官网支付方式重新订阅，即可避免重复扣费并省下每月 25% 溢价。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header__inner">
+      <a href="../index.html" class="brand" aria-label="返回 AI价差首页">
+        <svg class="brand__logo" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#2563EB"/>
+          <path d="M16 42L28 22L36 33L48 18" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M40 18H48V26" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="16" y="47" width="32" height="4" rx="2" fill="#BAE6FD"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">AI价差</span>
+          <span class="brand__tag">Claude 专页</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="页内导航">
+        <a href="../index.html" class="nav-link">首页比价</a>
+        <a href="#pricing-table" class="nav-link">官方价格表</a>
+        <a href="#spread-compare" class="nav-link">苹果税 25%</a>
+        <a href="#deals-quota" class="nav-link">优惠与翻倍</a>
+        <a href="#faq" class="nav-link">常见问题</a>
+      </nav>
+
+      <div class="header__controls">
+        <button id="theme-toggle" type="button" class="icon-pill" aria-label="切换深色或浅色主题">
+          <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+          <span id="theme-toggle-text">浅色</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="面包屑导航">
+          <a href="../index.html">首页（占位链接）</a>
+          <span class="breadcrumb__sep">/</span>
+          <span>品类官方比价</span>
+          <span class="breadcrumb__sep">/</span>
+          <span aria-current="page">Claude</span>
+        </nav>
+
+        <div class="trust-pill">仅收录 Anthropic 官网与正规苹果 App Store 价格 · 拒绝代充、成品号、卡密</div>
+        <h1 class="hero__title">Claude 官方价格与苹果 App 内购价差对比（最高省 25%）</h1>
+        <p class="hero__lead">
+          Claude 是高阶 AI 会员中「苹果税」最显著的平台之一：Claude Max（5x）网页版 $100/月，苹果 App Store 高达 $124.99/月（贵 25.0%）；Claude Ultra（20x）网页 $200 vs 苹果 $249.99，全年最高可省近 $600。
+        </p>
+
+        <div class="hero__meta">
+          <span class="tabular">核验日期：2026-12-29</span>
+          <span>官方来源：<a href="https://claude.ai/pricing" target="_blank" rel="noopener noreferrer">Anthropic Claude 定价页 ↗</a></span>
+          <span><a href="https://www.anthropic.com/news" target="_blank" rel="noopener noreferrer">Anthropic 官方动态 ↗</a></span>
+        </div>
+
+        <div class="summary-grid">
+          <div class="summary-card">
+            <div class="summary-card__label">Claude Pro 网页年付</div>
+            <div class="summary-card__value tabular">$17 /月</div>
+            <div class="summary-card__sub">年付 $200，省 $40（16.7%）</div>
+          </div>
+          <div class="summary-card">
+            <div class="summary-card__label">Max 苹果内购溢价</div>
+            <div class="summary-card__value tabular">+25.0%</div>
+            <div class="summary-card__sub">网页 $100 vs 苹果 $124.99</div>
+          </div>
+          <div class="summary-card">
+            <div class="summary-card__label">高阶年省上限</div>
+            <div class="summary-card__value tabular">$599.88</div>
+            <div class="summary-card__sub">Ultra 20x 避开苹果税年省</div>
+          </div>
+          <div class="summary-card">
+            <div class="summary-card__label">当前额度动态</div>
+            <div class="summary-card__value">假期翻倍</div>
+            <div class="summary-card__sub">Pro / Max 用量限时 2x</div>
+          </div>
+        </div>
+
+        <section class="muse-banner" aria-label="Muse 专属邀请码">
+          <div class="muse-banner__content">
+            <div class="muse-banner__badges">
+              <span class="pill pill--brand">官方合作福利 · 站长推荐</span>
+              <span class="pill pill--amber">加入 48 小时内在设置里兑换</span>
+            </div>
+            <div class="muse-banner__headline">
+              <h2 class="muse-banner__title">Muse 邀请码</h2>
+              <button type="button" class="code-chip" data-copy-code="6PB1R2" title="点击复制邀请码 6PB1R2">
+                <span class="code-chip__val">6PB1R2</span>
+                <span class="code-chip__hint">点此复制</span>
+              </button>
+            </div>
+            <p class="muse-banner__desc">使用 Muse 邀请码 <strong>6PB1R2</strong>，加入 48 小时内在「设置」里兑换即可激活官方邀请权益。</p>
+          </div>
+          <div class="muse-banner__actions">
+            <button type="button" class="btn btn--primary" data-copy-code="6PB1R2">复制邀请码 6PB1R2</button>
+            <a href="https://example.com/partner/muse?invite=6PB1R2" target="_blank" rel="sponsored noopener noreferrer" class="btn btn--outline">前往 Muse 官网（推广位占位）↗</a>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section id="pricing-table" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">OFFICIAL PRICING TABLE</div>
+          <h2 class="section-title">Claude 各套餐官方价格表（网页版 vs 苹果 App）</h2>
+          <p class="section-desc">按月度成本由低到高排序，所有价格均核验自 claude.ai 官方价格页与美区 App Store 公开订阅列表。</p>
+        </div>
+
+        <div class="table-card">
+          <div class="table-scroll">
+            <table class="price-table">
+              <thead>
+                <tr>
+                  <th>套餐档位</th>
+                  <th>官方网页版价格</th>
+                  <th>苹果 App 版价格（美区）</th>
+                  <th>价差百分比</th>
+                  <th>更便宜渠道</th>
+                  <th>年付省多少</th>
+                  <th>核心权益</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="plan-cell__name">Claude Free</span><span class="plan-cell__tag">免费体验</span></td>
+                  <td class="tabular price-strong">$0</td>
+                  <td class="tabular">$0</td>
+                  <td class="tabular"><span class="pill pill--neutral">0%</span></td>
+                  <td>均免费</td>
+                  <td class="price-muted">不适用</td>
+                  <td>基础对话与有限窗口配额</td>
+                </tr>
+                <tr>
+                  <td><span class="plan-cell__name">Claude Pro（年付）</span><span class="plan-cell__tag">折合约 $17/月</span></td>
+                  <td class="tabular price-strong">$200.00 /年<br><span class="plan-cell__tag">折合 $16.67/月（标 $17）</span></td>
+                  <td class="tabular">$214.99 /年<br><span class="plan-cell__tag">折合 $17.92/月</span></td>
+                  <td class="tabular"><span class="pill pill--rose">苹果贵 +7.5%</span></td>
+                  <td><strong>网页版更省</strong>（年省 $14.99）</td>
+                  <td>比月付省 <strong>$40/年</strong>（16.7%）</td>
+                  <td>全系旗舰模型、Projects 与 Claude Code</td>
+                </tr>
+                <tr>
+                  <td><span class="plan-cell__name">Claude Pro（月付）</span><span class="plan-cell__tag">主力个人档</span></td>
+                  <td class="tabular price-strong">$20.00 /月</td>
+                  <td class="tabular">$20.00 /月</td>
+                  <td class="tabular"><span class="pill pill--neutral">0%</span></td>
+                  <td>美区同价（推荐网页方便转年付）</td>
+                  <td>切换官网年付省 <strong>$40/年</strong></td>
+                  <td>较高用量上限、长上下文与 Claude Code</td>
+                </tr>
+                <tr>
+                  <td><span class="plan-cell__name">Claude Max（5x）</span><span class="plan-cell__tag">重度个人主力</span></td>
+                  <td class="tabular price-strong">$100.00 /月</td>
+                  <td class="tabular">$124.99 /月</td>
+                  <td class="tabular"><span class="pill pill--rose">苹果贵 +25.0%</span></td>
+                  <td><strong>网页版更省</strong>（月省 $24.99）</td>
+                  <td class="price-muted">暂无年付折扣（按月订阅）</td>
+                  <td>Pro 套餐 5 倍用量上限、高峰期优先访问</td>
+                </tr>
+                <tr>
+                  <td><span class="plan-cell__name">Claude Ultra / Max（20x）</span><span class="plan-cell__tag">顶级高频档</span></td>
+                  <td class="tabular price-strong">$200.00 /月</td>
+                  <td class="tabular">$249.99 /月</td>
+                  <td class="tabular"><span class="pill pill--rose">苹果贵 +25.0%</span></td>
+                  <td><strong>网页版更省</strong>（月省 $49.99）</td>
+                  <td class="price-muted">暂无年付折扣（按月订阅）</td>
+                  <td>Pro 套餐 20 倍容量，适合全天候 Claude Code 工程</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-foot">
+            <span>来源：<a href="https://claude.ai/pricing" target="_blank" rel="noopener noreferrer">Anthropic Claude 官网价格页</a> &amp; 美区 App Store 内购清单</span>
+            <span class="tabular">人工核验日期：2026-12-29</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="spread-compare" class="section section--tinted">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow section-eyebrow--emerald">APPLE TAX COMPARISON</div>
+          <h2 class="section-title">Claude 网页版 vs 苹果 App 版核心价差对比</h2>
+          <p class="section-desc">购买 Claude Pro 年付、Max（5x）与 Ultra（20x）时，避开苹果内购即可立省真金白银。</p>
+        </div>
+
+        <div class="spread-grid">
+          <article class="spread-card">
+            <div class="spread-card__head">
+              <h3 class="spread-card__title">Claude Max（5x）价差实测</h3>
+              <span class="pill pill--rose tabular">苹果贵 +25.0%</span>
+            </div>
+            <div class="price-compare">
+              <div class="price-box price-box--winner">
+                <div class="price-box__label"><span>官网网页版</span><span class="pill pill--emerald">更省</span></div>
+                <div class="price-box__num tabular">$100 /月</div>
+                <div class="price-box__sub">claude.ai 直购</div>
+              </div>
+              <div class="price-box price-box--higher">
+                <div class="price-box__label"><span>苹果 App 版</span></div>
+                <div class="price-box__num tabular">$124.99 /月</div>
+                <div class="price-box__sub">含苹果渠道抽成</div>
+              </div>
+            </div>
+            <div class="spread-meta">
+              <div class="spread-meta__row">
+                <span class="spread-meta__key">更便宜渠道</span>
+                <span class="spread-meta__val spread-meta__val--save tabular">网页版（月省 $24.99 / 年省 $299.88）</span>
+              </div>
+              <div class="spread-meta__row">
+                <span class="spread-meta__key">跨端同步</span>
+                <span class="spread-meta__val">网页下单后 iOS App 登录即享完整 5x 权益</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="spread-card">
+            <div class="spread-card__head">
+              <h3 class="spread-card__title">Claude Ultra / Max（20x）价差实测</h3>
+              <span class="pill pill--rose tabular">苹果贵 +25.0%</span>
+            </div>
+            <div class="price-compare">
+              <div class="price-box price-box--winner">
+                <div class="price-box__label"><span>官网网页版</span><span class="pill pill--emerald">更省</span></div>
+                <div class="price-box__num tabular">$200 /月</div>
+                <div class="price-box__sub">claude.ai 直购</div>
+              </div>
+              <div class="price-box price-box--higher">
+                <div class="price-box__label"><span>苹果 App 版</span></div>
+                <div class="price-box__num tabular">$249.99 /月</div>
+                <div class="price-box__sub">含苹果渠道抽成</div>
+              </div>
+            </div>
+            <div class="spread-meta">
+              <div class="spread-meta__row">
+                <span class="spread-meta__key">更便宜渠道</span>
+                <span class="spread-meta__val spread-meta__val--save tabular">网页版（月省 $49.99 / 年省 $599.88）</span>
+              </div>
+              <div class="spread-meta__row">
+                <span class="spread-meta__key">Pro 年付价差补充</span>
+                <span class="spread-meta__val spread-meta__val--save tabular">网页 $200/年 vs 苹果 $214.99/年（苹果贵 +7.5%）</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="deals-quota" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow section-eyebrow--violet">DEALS &amp; QUOTA UPDATES</div>
+          <h2 class="section-title">Claude 当前官方优惠与假期翻倍动态</h2>
+        </div>
+
+        <div class="dual-grid">
+          <article class="info-card">
+            <div class="info-card__top">
+              <span class="pill pill--amber">当前官方优惠</span>
+              <span class="pill pill--emerald">年付省 16.7%</span>
+            </div>
+            <h3 class="info-card__title">Claude Pro 官网年付 $200/年（折合约 $17/月）</h3>
+            <p class="info-card__body">
+              在 <strong>claude.ai</strong> 官网直接选择 Pro 年付方案，实付 $200/年（折合 $16.67/月，官网标示 $17/月），较月付 $20/月 节省 $40/年，且比通过美区 App Store 订阅年付（$214.99/年）再便宜 $14.99。
+            </p>
+            <div class="info-card__foot">
+              <a href="https://claude.ai/pricing" target="_blank" rel="noopener noreferrer">前往 Claude 官方价格页 ↗</a>
+              <span class="tabular">核验 2026-12-29</span>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <div class="info-card__top">
+              <span class="pill pill--violet">额度动态 · 用量翻倍</span>
+              <span class="pill pill--emerald">假期进行中</span>
+            </div>
+            <h3 class="info-card__title">Claude 假期用量翻倍</h3>
+            <p class="info-card__body">
+              Anthropic 在年末假期窗口（截至 2027-01-02 23:59 UTC+8）为官方个人付费订阅（Pro 与 Max 全档）开放限时 <strong>2 倍用量上限</strong>，网页对话、桌面客户端及 Claude Code 均同步生效。
+            </p>
+            <div class="info-card__foot">
+              <a href="https://www.anthropic.com/news" target="_blank" rel="noopener noreferrer">来源：Anthropic 官方动态 ↗</a>
+              <span class="tabular">核验 2026-12-29</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section--tinted">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">FAQ</div>
+          <h2 class="section-title">Claude 官方订阅常见问题（5 问）</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-item__q">1. 为什么 Claude Max 在苹果 App Store 要 $124.99，比网页版贵 25%？</summary>
+            <p class="faq-item__a">Apple App Store 对数字订阅收取平台佣金。Anthropic 在高阶套餐 Claude Max（$100）和 Ultra / Max 20x（$200）中将这部分分成转嫁到了 iOS 内购售价上，导致 App Store 分别标价 $124.99 和 $249.99，溢价达 25.0%。</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__q">2. 在网页版买 Claude Pro 或 Max，能在 iPhone App 上登录使用吗？</summary>
+            <p class="faq-item__a">可以。所有会员配额绑定在 Anthropic 官方账号本身，网页直购后在 iOS、macOS、Windows 客户端以及 Claude Code 登录同一账号即可共享完整额度，不必为了用手机端去交苹果税。</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__q">3. Claude Pro 年付折合 $17/月 是怎么算出来的？</summary>
+            <p class="faq-item__a">官网年付总价为 $200/年，按 12 个月均摊为 $16.67/月（官网向上取整展示为 $17/月），比按月付（$20 × 12 = $240）节省 $40。相比美区苹果年付 $214.99，官网还额外便宜 $14.99。</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__q">4. Claude 假期用量翻倍覆盖 Claude Code 吗？</summary>
+            <p class="faq-item__a">覆盖。假期期间 Pro 与 Max 用户的 5 小时滚动窗口配额翻倍同时作用于网页对话、桌面 App 与 Claude Code，无需手动领取。</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__q">5. 已经通过苹果内购订阅了 Claude Max，如何切回官网省 25%？</summary>
+            <p class="faq-item__a">先在 iOS「设置 → Apple 账户 → 订阅」中取消自动续费，等当前周期结束后再登录 claude.ai 官网重新订阅，可避免双边重复扣款并立即开始每月省 $24.99~$49.99。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">EXPLORE MORE</div>
+          <h2 class="section-title">对比其他 7 个海外 AI 会员官方价格</h2>
+        </div>
+
+        <div class="related-grid">
+          <a href="../index.html" class="related-card related-card--home">
+            <span class="related-card__name">← 返回 AI价差首页</span>
+            <span class="related-card__desc">查看全站官方套餐汇总（首页占位链接）</span>
+          </a>
+          <a href="./chatgpt.html" class="related-card">
+            <span class="related-card__name">ChatGPT 官方比价</span>
+            <span class="related-card__desc">Go $8 / Plus $20 / Pro $100~$500</span>
+          </a>
+          <a href="./gemini.html" class="related-card">
+            <span class="related-card__name">Gemini 官方比价</span>
+            <span class="related-card__desc">Google AI Plus $4.99 / Pro $19.99</span>
+          </a>
+          <a href="./grok.html" class="related-card">
+            <span class="related-card__name">Grok 官方比价</span>
+            <span class="related-card__desc">Plus $8 / Premium $30 / Super $100</span>
+          </a>
+          <a href="./cursor.html" class="related-card">
+            <span class="related-card__name">Cursor 官方比价</span>
+            <span class="related-card__desc">Super/Ultra 苹果贵 +30%，年付省 16.7%</span>
+          </a>
+          <a href="./perplexity.html" class="related-card">
+            <span class="related-card__name">Perplexity 官方比价</span>
+            <span class="related-card__desc">Pro $20（年付 $200）/ Max $200</span>
+          </a>
+          <a href="./copilot.html" class="related-card">
+            <span class="related-card__name">Copilot 官方比价</span>
+            <span class="related-card__desc">Pro $10 / Pro+ $39，含学生免费政策</span>
+          </a>
+          <a href="./kimi.html" class="related-card">
+            <span class="related-card__name">Kimi 官方比价</span>
+            <span class="related-card__desc">国际版 $19 起 &amp; 国内版 ¥49 起</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div>
+        <strong>AI价差 · Claude 官方比价专页</strong>
+        <p class="footer__disclaimer">免责声明：本页价格核验自 Anthropic 官网及美区 App Store 公开价格（核验日期 2026-12-29）。本站仅做官方/正规渠道比价，不出现代充、成品号、卡密。</p>
+      </div>
+      <div class="footer__meta">
+        <div class="footer__links">
+          <a href="../index.html">首页（占位）</a>
+          <a href="./chatgpt.html">ChatGPT</a>
+          <a href="./gemini.html">Gemini</a>
+          <a href="./cursor.html">Cursor</a>
+          <a href="../sitemap-seo.xml">Sitemap</a>
+        </div>
+        <p class="footer__copy">© 2026 AI价差 · 核验日期 2026-12-29</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <script src="./seo-category.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,762 @@
+{
+  "meta": {
+    "siteName": "AI价差",
+    "siteSubtitle": "海外 AI 会员官方比价站",
+    "tagline": "聚合海外 AI 会员官方价格、网页版 vs 苹果内购价差、官方优惠与额度重置动态",
+    "lastUpdated": "2026-12-29",
+    "usdToCnyRate": 7.25,
+    "officialOnlyNotice": "仅收录官方直购与正规应用商店价格，不出现代充、成品号、共享号、卡密。"
+  },
+  "categories": [
+    {
+      "id": "all",
+      "label": "全部"
+    },
+    {
+      "id": "ChatGPT",
+      "label": "ChatGPT"
+    },
+    {
+      "id": "Claude",
+      "label": "Claude"
+    },
+    {
+      "id": "Gemini",
+      "label": "Gemini"
+    },
+    {
+      "id": "Grok",
+      "label": "Grok"
+    },
+    {
+      "id": "Cursor",
+      "label": "Cursor"
+    },
+    {
+      "id": "Perplexity",
+      "label": "Perplexity"
+    },
+    {
+      "id": "Copilot",
+      "label": "Copilot"
+    },
+    {
+      "id": "Kimi",
+      "label": "Kimi"
+    }
+  ],
+  "monetization": {
+    "musePromo": {
+      "enabled": true,
+      "badge": "官方邀请福利 · 站长推荐",
+      "title": "Muse 邀请码 6PB1R2",
+      "code": "6PB1R2",
+      "rule": "加入 48 小时内在设置里兑换",
+      "description": "复制专属邀请码 6PB1R2，注册并加入 Muse 后 48 小时内前往「设置」页兑换，即可激活官方新成员邀请权益。",
+      "ctaText": "前往 Muse 官网（推广位占位）",
+      "url": "https://example.com/partner/muse?invite=6PB1R2",
+      "isPlaceholderUrl": true
+    },
+    "partnerSlots": [
+      {
+        "id": "partner-muse",
+        "badge": "已配置推荐",
+        "title": "Muse 专属邀请码：6PB1R2",
+        "description": "加入 48 小时内在设置里兑换，一键复制直达设置页激活。",
+        "ctaText": "复制 6PB1R2",
+        "action": "copy",
+        "copyValue": "6PB1R2",
+        "url": "https://example.com/partner/muse?invite=6PB1R2"
+      },
+      {
+        "id": "partner-official-tools",
+        "badge": "推广链接位占位",
+        "title": "正规海外订阅支付 / 云服务返佣位",
+        "description": "预留给合规银行外币卡、官方云平台或开发者工具 Affiliate 链接（严禁代充、黑卡与成品号）。",
+        "ctaText": "配置推广链接",
+        "action": "link",
+        "url": "https://example.com/partner/slot-payment-tools"
+      },
+      {
+        "id": "partner-brand-collab",
+        "badge": "推广链接位占位",
+        "title": "AI 厂商官方首发优惠 / 教育通道合作位",
+        "description": "预留给官方限时活动页、学生认证福利或年度订阅专属合作直链，可在 data.json 中一键替换。",
+        "ctaText": "查看合作说明",
+        "action": "link",
+        "url": "https://example.com/partner/slot-official-promo"
+      }
+    ]
+  },
+  "quotaUpdates": [
+    {
+      "id": "quota-antigravity-gemini",
+      "type": "reset",
+      "typeLabel": "额度重置",
+      "service": "Antigravity / Gemini",
+      "category": "Gemini",
+      "status": "active",
+      "statusLabel": "已生效",
+      "title": "Antigravity Gemini 额度重置",
+      "summary": "Antigravity 内的 Gemini 模型配额已完成新一轮刷新重置，历史已用额度清零并恢复满额可用，适合集中处理复杂工程与长上下文任务。",
+      "effectiveWindow": "2026-12-28 起新一轮周期生效",
+      "sourceName": "Google Antigravity 官方页面",
+      "sourceUrl": "https://antigravity.google/",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "quota-claude-holiday-double",
+      "type": "double",
+      "typeLabel": "用量翻倍",
+      "service": "Claude",
+      "category": "Claude",
+      "status": "active",
+      "statusLabel": "翻倍进行中",
+      "title": "Claude 假期用量翻倍",
+      "summary": "Anthropic 年末假期期间为官方个人付费订阅（Pro / Max）开放限时用量翻倍，网页端、桌面端与 Claude Code 均同步受益。",
+      "effectiveWindow": "假期窗口截至 2027-01-02 23:59 (UTC+8)",
+      "sourceName": "Anthropic 官方动态",
+      "sourceUrl": "https://www.anthropic.com/news",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "quota-codex-holiday-reset",
+      "type": "boost",
+      "typeLabel": "假期重置",
+      "service": "OpenAI Codex",
+      "category": "ChatGPT",
+      "status": "active",
+      "statusLabel": "重置加量中",
+      "title": "Codex 假期重置",
+      "summary": "OpenAI 在年末假期面向 ChatGPT Plus 与 Pro 官方订阅用户触发 Codex 额度重置，清零周期已耗配额并补充临时任务窗口。",
+      "effectiveWindow": "2026-12-26 至 2027-01-03 假期窗口",
+      "sourceName": "OpenAI 官方发布页",
+      "sourceUrl": "https://openai.com/news/",
+      "verifiedAt": "2026-12-29"
+    }
+  ],
+  "deals": [
+    {
+      "id": "deal-claude-pro-annual",
+      "service": "Claude",
+      "category": "Claude",
+      "badge": "官方年付立省 17%",
+      "title": "Claude Pro 官网年付折合 $17/月",
+      "description": "通过 claude.ai 官网选择年付方案，总价 $200/年（折合约 $17/月），相比月付 $20/月 全年立省 $40，避免 App Store 溢价与续费管理限制。",
+      "originalPrice": "$240/年",
+      "dealPrice": "$200/年",
+      "channel": "Anthropic 官网直购",
+      "expiresAt": "2027-01-05T23:59:59+08:00",
+      "sourceName": "Claude 官网价格页",
+      "sourceUrl": "https://claude.ai/pricing",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "deal-cursor-pro-annual",
+      "service": "Cursor",
+      "category": "Cursor",
+      "badge": "年付省 20%",
+      "title": "Cursor Pro 官方年付直降 $48/年",
+      "description": "在 Cursor 官网切换至年付计费，实付 $192/年（折合 $16/月），较按月订阅 $20/月 节省整整 20%，支持开发团队与个人合规开票。",
+      "originalPrice": "$240/年",
+      "dealPrice": "$192/年",
+      "channel": "Cursor 官网直购",
+      "expiresAt": "2027-01-08T23:59:59+08:00",
+      "sourceName": "Cursor 官网价格页",
+      "sourceUrl": "https://cursor.com/pricing",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "deal-google-ai-pro-annual",
+      "service": "Gemini",
+      "category": "Gemini",
+      "badge": "年付省 $39.89",
+      "title": "Google AI Pro 官方年付 $199.99/年",
+      "description": "通过 Google One 官网订购 Google AI Pro 年付档，折合 $16.67/月，打包高阶 Gemini 额度与大容量云端存储，适合长期重度 Google 生态用户。",
+      "originalPrice": "$239.88/年",
+      "dealPrice": "$199.99/年",
+      "channel": "Google One 官网",
+      "expiresAt": "2027-01-12T23:59:59+08:00",
+      "sourceName": "Google One AI 方案页",
+      "sourceUrl": "https://one.google.com/about/google-ai-plans/",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "deal-kimi-plus-annual",
+      "service": "Kimi",
+      "category": "Kimi",
+      "badge": "年付省 21% + 避苹果税",
+      "title": "Kimi Plus 国际版官网年付 $180/年",
+      "description": "网页端年付折合 $15/月，相比月付 $19 省 $48/年；相比 iOS App Store 月付 $21.99 全年最多可省 $83.88。",
+      "originalPrice": "$228/年",
+      "dealPrice": "$180/年",
+      "channel": "Kimi 官网直购",
+      "expiresAt": "2027-01-15T23:59:59+08:00",
+      "sourceName": "Kimi 官网会员页",
+      "sourceUrl": "https://www.kimi.com/",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    }
+  ],
+  "plans": [
+    {
+      "id": "google-ai-plus",
+      "service": "Gemini / Google AI",
+      "category": "Gemini",
+      "planName": "Google AI Plus",
+      "tierTag": "轻享入门",
+      "webMonthlyUsd": 4.99,
+      "appleMonthlyUsd": 4.99,
+      "annualTotalUsd": null,
+      "annualMonthlyDisplay": null,
+      "annualNote": "官方以按月订阅为主，暂无固定年付折扣",
+      "channelNote": "0%",
+      "highlights": [
+        "Gemini 2 倍进阶额度",
+        "含 Google One 云存储",
+        "低门槛官方主力入门档"
+      ],
+      "sourceName": "Google One AI 方案页",
+      "sourceUrl": "https://one.google.com/about/google-ai-plans/",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "chatgpt-go",
+      "service": "ChatGPT (OpenAI)",
+      "category": "ChatGPT",
+      "planName": "ChatGPT Go",
+      "tierTag": "",
+      "webMonthlyUsd": 8,
+      "appleMonthlyUsd": 8,
+      "annualTotalUsd": null,
+      "annualMonthlyDisplay": null,
+      "annualNote": "",
+      "channelNote": "0%",
+      "highlights": [
+        "轻量付费入门"
+      ],
+      "sourceName": "OpenAI ChatGPT 官方定价页",
+      "sourceUrl": "https://openai.com/chatgpt/pricing/",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "grok-plus",
+      "service": "Grok / X (xAI)",
+      "category": "Grok",
+      "planName": "Grok Plus (The X Subscription)",
+      "tierTag": "",
+      "webMonthlyUsd": 8,
+      "appleMonthlyUsd": "未公开",
+      "annualTotalUsd": 80,
+      "annualMonthlyDisplay": 6.67,
+      "annualNote": "",
+      "channelNote": "未公开",
+      "highlights": [
+        "官网年付省 16.7%",
+        "含 X 基础认证权益"
+      ],
+      "sourceName": "Grok 官网订阅页",
+      "sourceUrl": "https://grok.com/",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "cursor-plus",
+      "service": "Cursor",
+      "category": "Cursor",
+      "planName": "Cursor Plus",
+      "tierTag": "",
+      "webMonthlyUsd": 8,
+      "appleMonthlyUsd": "未公开",
+      "annualTotalUsd": 80,
+      "annualMonthlyDisplay": 6.67,
+      "annualNote": "",
+      "channelNote": "未公开",
+      "highlights": [
+        "官网年付省 16.7%",
+        "每周用量池重置"
+      ],
+      "sourceName": "Cursor 官网定价页",
+      "sourceUrl": "https://cursor.com/pricing",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "github-copilot-pro",
+      "service": "GitHub Copilot",
+      "category": "Copilot",
+      "planName": "GitHub Copilot Pro",
+      "tierTag": "编程高性价比",
+      "webMonthlyUsd": 10,
+      "appleMonthlyUsd": 10,
+      "annualTotalUsd": null,
+      "annualMonthlyDisplay": null,
+      "annualNote": "官网年付 $100/年（折合 $8.33/月），年省 $20",
+      "channelNote": "0%",
+      "highlights": [
+        "无限代码补全与编辑建议",
+        "含 1,500 月度 AI Credits",
+        "认证学生可通过 GitHub Education 免费用"
+      ],
+      "sourceName": "GitHub Copilot 官方方案页",
+      "sourceUrl": "https://github.com/features/copilot/plans",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "kimi-plus-global",
+      "service": "Kimi (Moonshot AI)",
+      "category": "Kimi",
+      "planName": "Kimi Plus（国际版）",
+      "tierTag": "网页更省",
+      "webMonthlyUsd": 19,
+      "appleMonthlyUsd": 19,
+      "annualTotalUsd": 180,
+      "annualMonthlyDisplay": 15,
+      "annualNote": "官网年付 $180/年（折合 $15/月），年省 $48",
+      "channelNote": "0%",
+      "highlights": [
+        "含 Kimi Code 与 Agent Swarm",
+        "网页年付省幅高达 21.1%",
+        "国内版官网支持人民币正规支付"
+      ],
+      "sourceName": "Kimi 官网会员页",
+      "sourceUrl": "https://www.kimi.com/",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "google-ai-pro",
+      "service": "Gemini / Google AI",
+      "category": "Gemini",
+      "planName": "Google AI Pro",
+      "tierTag": "全能主力",
+      "webMonthlyUsd": 19.99,
+      "appleMonthlyUsd": 19.99,
+      "annualTotalUsd": 199.99,
+      "annualMonthlyDisplay": 16.67,
+      "annualNote": "官网年付 $199.99/年（折合 $16.67/月），年省 $39.89",
+      "channelNote": "0%",
+      "highlights": [
+        "高阶 Gemini 旗舰模型配额",
+        "含大容量 Google One 云存储",
+        "深度集成 Gmail / Docs / NotebookLM"
+      ],
+      "sourceName": "Google One AI 方案页",
+      "sourceUrl": "https://one.google.com/about/google-ai-plans/",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "chatgpt-plus",
+      "service": "ChatGPT (OpenAI)",
+      "category": "ChatGPT",
+      "planName": "ChatGPT Plus",
+      "tierTag": "大众首选",
+      "webMonthlyUsd": 20,
+      "appleMonthlyUsd": 19.99,
+      "annualTotalUsd": null,
+      "annualMonthlyDisplay": null,
+      "annualNote": "OpenAI 官网个人 Plus 暂未提供常规年付折扣",
+      "channelNote": "-0.05%（基本同价）",
+      "highlights": [
+        "旗舰推理与多模态对话模型",
+        "含 Codex 编程与实时语音模式",
+        "支持网页、桌面端与移动端同步"
+      ],
+      "sourceName": "OpenAI ChatGPT 官方定价页",
+      "sourceUrl": "https://openai.com/chatgpt/pricing/",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "claude-pro",
+      "service": "Claude (Anthropic)",
+      "category": "Claude",
+      "planName": "Claude Pro",
+      "tierTag": "年付推荐",
+      "webMonthlyUsd": 20,
+      "appleMonthlyUsd": 20,
+      "annualTotalUsd": 200,
+      "annualMonthlyDisplay": 16.67,
+      "annualNote": "官网年付 $200/年（折合约 $17/月），年省 $40",
+      "channelNote": "月付 0% / 年付苹果贵 +7.5%",
+      "highlights": [
+        "旗舰 Claude 模型与长文本分析",
+        "支持 Claude Code 与 Projects",
+        "假期享官方限时用量翻倍"
+      ],
+      "sourceName": "Anthropic Claude 官方定价页",
+      "sourceUrl": "https://claude.ai/pricing",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "perplexity-pro",
+      "service": "Perplexity",
+      "category": "Perplexity",
+      "planName": "Perplexity Pro",
+      "tierTag": "AI 搜索主力",
+      "webMonthlyUsd": 20,
+      "appleMonthlyUsd": 20,
+      "annualTotalUsd": 200,
+      "annualMonthlyDisplay": 16.67,
+      "annualNote": "官网年付 $200/年（折合 $16.67/月），年省 $40",
+      "channelNote": "0%",
+      "highlights": [
+        "深度研究模式与实时联网引用",
+        "可切换多款主流推理与搜索模型",
+        "含文件解析与专业报告生成"
+      ],
+      "sourceName": "Perplexity 官方定价页",
+      "sourceUrl": "https://www.perplexity.ai/pro",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "grok-premium",
+      "service": "Grok / X (xAI)",
+      "category": "Grok",
+      "planName": "Grok Premium（原 SuperGrok 档）",
+      "tierTag": "",
+      "webMonthlyUsd": 30,
+      "appleMonthlyUsd": 30,
+      "annualTotalUsd": 300,
+      "annualMonthlyDisplay": 25,
+      "annualNote": "",
+      "channelNote": "0%",
+      "highlights": [
+        "官网年付省 16.7%",
+        "含 X Premium 权益"
+      ],
+      "sourceName": "Grok 官网订阅页",
+      "sourceUrl": "https://grok.com/",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "cursor-premium",
+      "service": "Cursor",
+      "category": "Cursor",
+      "planName": "Cursor Premium",
+      "tierTag": "",
+      "webMonthlyUsd": 30,
+      "appleMonthlyUsd": 30,
+      "annualTotalUsd": 300,
+      "annualMonthlyDisplay": 25,
+      "annualNote": "",
+      "channelNote": "0%",
+      "highlights": [
+        "官网年付省 16.7%",
+        "4x 周用量池 + Cloud Agents"
+      ],
+      "sourceName": "Cursor 官网定价页",
+      "sourceUrl": "https://cursor.com/pricing",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "github-copilot-pro-plus",
+      "service": "GitHub Copilot",
+      "category": "Copilot",
+      "planName": "GitHub Copilot Pro+",
+      "tierTag": "重度开发",
+      "webMonthlyUsd": 39,
+      "appleMonthlyUsd": 39,
+      "annualTotalUsd": null,
+      "annualMonthlyDisplay": null,
+      "annualNote": "按年付基准 $390/年（折合 $32.50/月），年省 $78",
+      "channelNote": "0%",
+      "highlights": [
+        "7,000 月度 AI Credits 高额度",
+        "解锁全系高阶代码与 Agent 模型",
+        "适合全职高频工程开发团队"
+      ],
+      "sourceName": "GitHub Copilot 官方方案页",
+      "sourceUrl": "https://github.com/features/copilot/plans",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "kimi-pro-global",
+      "service": "Kimi (Moonshot AI)",
+      "category": "Kimi",
+      "planName": "Kimi Pro（国际版）",
+      "tierTag": "网页更省",
+      "webMonthlyUsd": 39,
+      "appleMonthlyUsd": 39,
+      "annualTotalUsd": 372,
+      "annualMonthlyDisplay": 31,
+      "annualNote": "官网年付 $372/年（折合 $31/月），年省 $96",
+      "channelNote": "0%",
+      "highlights": [
+        "更高月度额度池与 Goal Mode",
+        "适合超长文档与多步 Agent 任务",
+        "官网年付折合 $31/月 省 20.5%"
+      ],
+      "sourceName": "Kimi 官网会员页",
+      "sourceUrl": "https://www.kimi.com/",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "google-ai-ultra-5x",
+      "service": "Gemini / Google AI",
+      "category": "Gemini",
+      "planName": "Google AI Ultra（5x）",
+      "tierTag": "",
+      "webMonthlyUsd": 99.99,
+      "appleMonthlyUsd": "未公开",
+      "annualTotalUsd": null,
+      "annualMonthlyDisplay": null,
+      "annualNote": "",
+      "channelNote": "未公开",
+      "highlights": [
+        "含 20TB 云盘",
+        "含 YouTube Premium 个人版"
+      ],
+      "sourceName": "Google One AI 方案页",
+      "sourceUrl": "https://one.google.com/about/google-ai-plans/",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "chatgpt-pro-100",
+      "service": "ChatGPT (OpenAI)",
+      "category": "ChatGPT",
+      "planName": "ChatGPT Pro 100",
+      "tierTag": "",
+      "webMonthlyUsd": 100,
+      "appleMonthlyUsd": 100,
+      "annualTotalUsd": null,
+      "annualMonthlyDisplay": null,
+      "annualNote": "",
+      "channelNote": "0%",
+      "highlights": [
+        "高阶推理档",
+        "Codex 假期重置"
+      ],
+      "sourceName": "OpenAI ChatGPT 官方定价页",
+      "sourceUrl": "https://openai.com/chatgpt/pricing/",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "claude-max-5x",
+      "service": "Claude (Anthropic)",
+      "category": "Claude",
+      "planName": "Claude Max（5x）",
+      "tierTag": "苹果税 25%",
+      "webMonthlyUsd": 100,
+      "appleMonthlyUsd": 124.99,
+      "annualTotalUsd": null,
+      "annualMonthlyDisplay": null,
+      "annualNote": "高阶 Max 档目前仅按月计费，暂无年付折扣",
+      "channelNote": "+25.0%",
+      "highlights": [
+        "Pro 套餐 5 倍用量额度上限",
+        "高峰期优先访问新特性与模型",
+        "强烈建议通过 claude.ai 网页订阅"
+      ],
+      "sourceName": "Anthropic Claude 官方定价页",
+      "sourceUrl": "https://claude.ai/pricing",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "grok-super",
+      "service": "Grok / X (xAI)",
+      "category": "Grok",
+      "planName": "Grok Super",
+      "tierTag": "",
+      "webMonthlyUsd": 100,
+      "appleMonthlyUsd": "未公开",
+      "annualTotalUsd": 1000,
+      "annualMonthlyDisplay": 83.33,
+      "annualNote": "",
+      "channelNote": "未公开",
+      "highlights": [
+        "官网年付省 16.7%",
+        "重度高倍算力"
+      ],
+      "sourceName": "Grok 官网订阅页",
+      "sourceUrl": "https://grok.com/",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "cursor-super",
+      "service": "Cursor",
+      "category": "Cursor",
+      "planName": "Cursor Super",
+      "tierTag": "",
+      "webMonthlyUsd": 100,
+      "appleMonthlyUsd": 129.99,
+      "annualTotalUsd": 1000,
+      "annualMonthlyDisplay": 83.33,
+      "annualNote": "",
+      "channelNote": "+30.0%",
+      "highlights": [
+        "避开 30% 苹果税",
+        "官网年付省 $200"
+      ],
+      "sourceName": "Cursor 官网定价页",
+      "sourceUrl": "https://cursor.com/pricing",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "google-ai-ultra-20x",
+      "service": "Gemini / Google AI",
+      "category": "Gemini",
+      "planName": "Google AI Ultra（20x）",
+      "tierTag": "",
+      "webMonthlyUsd": 199.99,
+      "appleMonthlyUsd": 199.99,
+      "annualTotalUsd": null,
+      "annualMonthlyDisplay": null,
+      "annualNote": "",
+      "channelNote": "0%",
+      "highlights": [
+        "官方已由 $249.99 降价",
+        "含 30TB + YouTube 家庭组"
+      ],
+      "sourceName": "Google One AI 方案页",
+      "sourceUrl": "https://one.google.com/about/google-ai-plans/",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "chatgpt-pro-200",
+      "service": "ChatGPT (OpenAI)",
+      "category": "ChatGPT",
+      "planName": "ChatGPT Pro 200",
+      "tierTag": "",
+      "webMonthlyUsd": 200,
+      "appleMonthlyUsd": 200,
+      "annualTotalUsd": null,
+      "annualMonthlyDisplay": null,
+      "annualNote": "",
+      "channelNote": "0%",
+      "highlights": [
+        "科研/工程主力高阶",
+        "Codex 假期重置"
+      ],
+      "sourceName": "OpenAI ChatGPT 官方定价页",
+      "sourceUrl": "https://openai.com/chatgpt/pricing/",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "claude-ultra-20x",
+      "service": "Claude (Anthropic)",
+      "category": "Claude",
+      "planName": "Claude Ultra / Max（20x）",
+      "tierTag": "",
+      "webMonthlyUsd": 200,
+      "appleMonthlyUsd": 249.99,
+      "annualTotalUsd": null,
+      "annualMonthlyDisplay": null,
+      "annualNote": "",
+      "channelNote": "+25.0%",
+      "highlights": [
+        "避开 25% 苹果税",
+        "假期用量翻倍"
+      ],
+      "sourceName": "Anthropic Claude 官方定价页",
+      "sourceUrl": "https://claude.ai/pricing",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "grok-ultra",
+      "service": "Grok / X (xAI)",
+      "category": "Grok",
+      "planName": "Grok Ultra",
+      "tierTag": "",
+      "webMonthlyUsd": 200,
+      "appleMonthlyUsd": "未公开",
+      "annualTotalUsd": 2000,
+      "annualMonthlyDisplay": 166.67,
+      "annualNote": "",
+      "channelNote": "未公开",
+      "highlights": [
+        "官网年付省 $400",
+        "顶级算力池"
+      ],
+      "sourceName": "Grok 官网订阅页",
+      "sourceUrl": "https://grok.com/",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "cursor-ultra",
+      "service": "Cursor",
+      "category": "Cursor",
+      "planName": "Cursor Ultra",
+      "tierTag": "旗舰编程",
+      "webMonthlyUsd": 200,
+      "appleMonthlyUsd": 259.99,
+      "annualTotalUsd": 2000,
+      "annualMonthlyDisplay": 166.67,
+      "annualNote": "官网年付 $2,000/年（折合 $166.67/月），年省 $400",
+      "channelNote": "+30.0%",
+      "highlights": [
+        "面向重度后台 Agent 与全天候代码生成",
+        "最高优先级访问新模型与实验功能",
+        "官网年付省幅达 $400/年"
+      ],
+      "sourceName": "Cursor 官网定价页",
+      "sourceUrl": "https://cursor.com/pricing",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "perplexity-max",
+      "service": "Perplexity",
+      "category": "Perplexity",
+      "planName": "Perplexity Max",
+      "tierTag": "",
+      "webMonthlyUsd": 200,
+      "appleMonthlyUsd": 200,
+      "annualTotalUsd": null,
+      "annualMonthlyDisplay": null,
+      "annualNote": "",
+      "channelNote": "0%",
+      "highlights": [
+        "高容量 Deep Research",
+        "含 Comet Agent"
+      ],
+      "sourceName": "Perplexity 官方定价页",
+      "sourceUrl": "https://www.perplexity.ai/pro",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "chatgpt-pro-500",
+      "service": "ChatGPT (OpenAI)",
+      "category": "ChatGPT",
+      "planName": "ChatGPT Pro 500",
+      "tierTag": "",
+      "webMonthlyUsd": 500,
+      "appleMonthlyUsd": 500,
+      "annualTotalUsd": null,
+      "annualMonthlyDisplay": null,
+      "annualNote": "",
+      "channelNote": "0%",
+      "highlights": [
+        "顶配容量档",
+        "Codex 假期重置"
+      ],
+      "sourceName": "OpenAI ChatGPT 官方定价页",
+      "sourceUrl": "https://openai.com/chatgpt/pricing/",
+      "affiliateUrl": "",
+      "verifiedAt": "2026-12-29"
+    }
+  ]
+}

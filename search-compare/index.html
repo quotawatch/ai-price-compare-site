@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>站内搜索与套餐并排对比工具 — AI价差</title>
+  <meta name="description" content="AI价差官方套餐站内搜索与并排对比工具：覆盖 8 家主流海外 AI 服务的 26 个官方套餐，支持中英文与拼音首字母搜索、多维筛选排序、网页版 vs 美区苹果 App 版价差分级高亮、最多 4 套餐并排对比及分享链接还原。">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Cpath d='M18 44L28 18h8l10 26h-7l-2.2-6H27.2L25 44h-7zm11.2-12h5.6L32 24.4 29.2 32z' fill='%23fff'/%3E%3Ccircle cx='49' cy='17' r='5' fill='%2334d399'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('aijiacha-theme');
+        var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.setAttribute('data-theme', saved === 'dark' || saved === 'light' ? saved : (dark ? 'dark' : 'light'));
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="sr-only" href="#main-content">跳至主要内容</a>
+
+  <!-- 数据源与离线兜底状态提示条 -->
+  <div id="data-source-banner" class="source-banner" role="status" aria-live="polite">
+    <div class="container source-banner__inner">
+      <div id="data-source-text" class="source-banner__text">
+        正在加载官方套餐数据（核验日期 2026-12-29）…
+      </div>
+      <div class="source-banner__actions">
+        <label class="btn btn--xs btn--outline" for="manual-json-input" title="离线双击模式下可手动载入最新 data.json 验证">
+          载入本地 data.json
+          <input id="manual-json-input" type="file" accept=".json,application/json" hidden>
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <!-- 顶部导航栏（视觉对齐主站） -->
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="https://18513071183.github.io/ai-price-compare-site/" title="返回 AI价差主站">
+        <svg class="brand__logo" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#2563eb"></rect>
+          <path d="M18 44L28 18h8l10 26h-7l-2.2-6H27.2L25 44h-7zm11.2-12h5.6L32 24.4 29.2 32z" fill="#ffffff"></path>
+          <circle cx="49" cy="17" r="5" fill="#34d399"></circle>
+        </svg>
+        <span class="brand__name">AI价差</span>
+        <span class="brand__tag">搜索与对比</span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <a class="nav-link" href="https://18513071183.github.io/ai-price-compare-site/">主站首页</a>
+        <a class="nav-link is-active" href="./index.html" aria-current="page">搜索与对比</a>
+        <a class="nav-link" href="../price-history/index.html">价格历史</a>
+        <a class="nav-link" href="#compare-section">并排对比区</a>
+        <a class="nav-link" href="#results-section">26 档清单</a>
+      </nav>
+
+      <div class="header__controls">
+        <button id="currency-toggle" class="icon-pill" type="button" aria-pressed="false" title="切换显示人民币参考价（1 USD ≈ ¥7.25）">
+          <span class="icon-pill__label">USD</span>
+        </button>
+        <button id="theme-toggle" class="icon-pill" type="button" aria-label="切换深色或浅色主题">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span id="theme-toggle-text">浅色</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <!-- 顶部说明 -->
+    <section class="hero" aria-labelledby="page-title">
+      <div class="trust-pill">仅收录官方网页直购 &amp; 美区 App Store 公开价 · 不含代充 / 成品号 / 卡密</div>
+      <h1 id="page-title" class="hero__title">26 档官方 AI 会员搜索与并排对比</h1>
+      <p class="hero__subtitle">
+        覆盖 ChatGPT、Claude、Gemini、Grok、Cursor、Perplexity、Copilot、Kimi 全部 26 个官方个人订阅档位。快速筛选网页版 vs 美区苹果 App 版价差，勾选最多 4 个套餐横向横评，一键复制表格或生成分享链接。
+      </p>
+    </section>
+
+    <!-- 搜索与多维筛选面板 -->
+    <section class="filter-panel" aria-label="套餐搜索与筛选条件">
+      <div class="search-box">
+        <svg class="search-box__icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.35-4.35"></path>
+        </svg>
+        <label class="sr-only" for="search-input">搜索套餐名称、厂商、用途或拼音首字母</label>
+        <input
+          id="search-input"
+          class="search-box__input"
+          type="search"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="搜索套餐/厂商/用途/拼音首字母（如 Claude Max、编程、bc、苹果税、200、年付）…"
+        >
+        <div class="search-box__kbd">
+          <button id="search-clear-btn" class="search-clear-btn" type="button" hidden aria-label="清空搜索词">清空</button>
+          <span class="kbd-badge" title="按 / 快速聚焦搜索框，按 Esc 清空">/</span>
+        </div>
+      </div>
+
+      <!-- 厂商快速标签 -->
+      <div id="vendor-pills" class="pill-strip" role="group" aria-label="按厂商筛选"></div>
+
+      <!-- 用途类别标签 -->
+      <div id="usecase-pills" class="pill-strip" role="group" aria-label="按用途类别筛选"></div>
+
+      <!-- 四维下拉筛选与排序 -->
+      <div class="filter-selects">
+        <label class="select-field">
+          <span class="select-field__label">网页版月价区间</span>
+          <select id="filter-price" class="select-input">
+            <option value="all">全部价格区间</option>
+            <option value="0-10">$0 – $10 / 月（轻享入门）</option>
+            <option value="10-30">$10 – $30 / 月（主力个人）</option>
+            <option value="31-100">$31 – $100 / 月（进阶高频）</option>
+            <option value="100+">$100 以上 / 月（顶配重度）</option>
+          </select>
+        </label>
+
+        <label class="select-field">
+          <span class="select-field__label">渠道可用性与价差</span>
+          <select id="filter-channel" class="select-input">
+            <option value="all">全部渠道</option>
+            <option value="has-apple">有苹果 App 公开价</option>
+            <option value="web-only">仅网页版（苹果未公开）</option>
+            <option value="has-premium">仅看存在苹果溢价</option>
+          </select>
+        </label>
+
+        <label class="select-field">
+          <span class="select-field__label">计费周期</span>
+          <select id="filter-cycle" class="select-input">
+            <option value="all">全部周期</option>
+            <option value="monthly_and_annual">支持官网年付折扣</option>
+            <option value="monthly_only">仅按月付</option>
+          </select>
+        </label>
+
+        <label class="select-field">
+          <span class="select-field__label">排序方式</span>
+          <select id="sort-select" class="select-input">
+            <option value="web-asc">网页版月价：低 → 高</option>
+            <option value="web-desc">网页版月价：高 → 低</option>
+            <option value="apple-asc">苹果 App 月价：低 → 高</option>
+            <option value="apple-desc">苹果 App 月价：高 → 低</option>
+            <option value="spread-usd-desc">价差金额（美元）：高 → 低</option>
+            <option value="spread-pct-desc">价差百分比：高 → 低</option>
+          </select>
+        </label>
+      </div>
+
+      <!-- 工具栏：匹配计数 + 重置 + 视图切换 -->
+      <div class="results-toolbar">
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+          <span id="results-summary" class="tabular" style="font-size:13.5px;font-weight:700;">正在载入套餐…</span>
+          <button id="reset-filters-btn" class="btn btn--xs btn--ghost" type="button" hidden>重置全部筛选</button>
+        </div>
+        <div class="view-switch" role="group" aria-label="切换结果展示视图">
+          <button type="button" class="view-switch__btn" data-view-btn="cards" aria-pressed="true">卡片视图</button>
+          <button type="button" class="view-switch__btn" data-view-btn="table" aria-pressed="false">表格视图</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 最多 4 套餐并排对比工作台 -->
+    <section id="compare-section" class="compare-section" aria-labelledby="compare-heading">
+      <div class="compare-head">
+        <h2 id="compare-heading" class="compare-head__title">
+          并排对比工作台
+          <span id="compare-count-badge" class="pill pill--brand tabular">0 / 4</span>
+        </h2>
+        <div id="compare-actions" class="compare-actions" hidden>
+          <button id="copy-compare-text" class="btn btn--xs btn--outline" type="button">复制纯文本</button>
+          <button id="copy-compare-md" class="btn btn--xs btn--outline" type="button">复制 Markdown 表</button>
+          <button id="copy-share-url" class="btn btn--xs btn--primary" type="button">复制分享链接</button>
+          <button id="clear-compare-btn" class="btn btn--xs btn--ghost" type="button">清空对比</button>
+        </div>
+      </div>
+      <div id="compare-body"></div>
+    </section>
+
+    <!-- 搜索结果列表 -->
+    <section id="results-section" class="results-section" aria-label="官方套餐搜索结果">
+      <div id="results-container"></div>
+
+      <!-- 空结果引导态 -->
+      <div id="empty-state" class="empty-state" hidden>
+        <p class="empty-state__title">没有找到符合当前筛选条件的官方套餐</p>
+        <p class="empty-state__desc">
+          建议放宽价格区间或渠道筛选，也可以尝试搜索拼音首字母（如 <code>bc</code> 编程、<code>dh</code> 对话）或点击下方快捷入口重新浏览。
+        </p>
+        <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;">
+          <button id="empty-reset-btn" class="btn btn--sm btn--primary" type="button">重置全部筛选条件</button>
+          <button class="btn btn--sm btn--outline" type="button" data-empty-preset="premium">只看存在苹果溢价的套餐</button>
+          <button class="btn btn--sm btn--outline" type="button" data-empty-preset="annual">只看支持官网年付折扣的套餐</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 底部悬浮已选对比条 -->
+  <aside id="compare-dock" class="compare-dock" hidden aria-label="已选对比快捷栏">
+    <div class="container compare-dock__inner">
+      <div id="dock-chips" class="dock-chips"></div>
+      <div class="dock-actions">
+        <button id="dock-scroll-btn" class="btn btn--sm btn--primary" type="button">查看并排对比 ↑</button>
+        <button id="dock-clear-btn" class="btn btn--sm btn--ghost" type="button">清空</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- 页脚口径与免责声明 -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div>
+        <strong style="color:var(--text-primary);font-size:14px;">AI价差 · 站内搜索与官方套餐对比工具</strong>
+        <p style="margin:6px 0 0;max-width:680px;">
+          价格口径声明：全部价格均取自厂商官方定价页及美区 Apple App Store 公开标价，核验日期 <strong id="footer-verified-date" class="tabular">2026-12-29</strong>。
+          美区外 App Store 价格可能因地区定价档位、消费税与汇率产生差异；未在美区公开独立苹果内购价的套餐一律标示「未公开 / 无内购」，绝不编造估算价。本站不收录也不推荐代充、成品号、共享号或卡密等灰色渠道。
+        </p>
+      </div>
+      <div class="footer__links">
+        <a href="https://18513071183.github.io/ai-price-compare-site/">返回主站</a>
+        <a href="#compare-section">回到对比表</a>
+        <a href="#main-content">回到顶部</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 轻量 Toast 提示 -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- 零依赖原生脚本：先加载 26 档离线兜底，再执行主逻辑 -->
+  <script src="./fallback-plans.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

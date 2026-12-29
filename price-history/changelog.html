@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>官方价格变更日志 — AI价差（按日期倒序追踪降价与涨价）</title>
+  <meta name="description" content="按日期倒序展示 26 个主流海外 AI 会员的网页版与美区苹果 App Store 价格变更记录，支持按套餐、渠道、涨跌筛选，所有示例对比点均明确标清口径。">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F8FAFC">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#090D16">
+  <link rel="canonical" href="https://18513071183.github.io/ai-price-compare-site/price-history/changelog.html">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563EB'/%3E%3Cpath d='M16 42L28 22L36 33L48 18' stroke='%23FFF' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Cpath d='M40 18H48V26' stroke='%23FFF' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('aijiacha-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+</head>
+<body data-page="changelog">
+  <!-- file:// 直接双击打开时的离线兜底提示 -->
+  <div id="local-file-banner" class="local-banner" hidden>
+    <div class="container local-banner__inner">
+      <div class="local-banner__text">
+        <strong>离线直开模式（兜底快照）：</strong>
+        <span>当前使用与 <code>history-data.json</code> 一致的内置兜底数据；如需在 <code>file://</code> 下查看刚修改的本地文件，可点右侧直接载入：</span>
+      </div>
+      <div class="local-banner__actions">
+        <label class="btn btn--xs btn--outline" for="manual-json-input">载入 history-data.json</label>
+        <input id="manual-json-input" type="file" accept=".json,application/json" hidden>
+        <button id="dismiss-local-banner" type="button" class="btn btn--xs btn--ghost">知道了</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 顶部导航 -->
+  <header class="site-header">
+    <div class="container header__inner">
+      <a href="https://18513071183.github.io/ai-price-compare-site/" class="brand" aria-label="AI价差 主站">
+        <svg class="brand__logo" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#2563EB"/>
+          <path d="M16 42L28 22L36 33L48 18" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M40 18H48V26" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="16" y="47" width="32" height="4" rx="2" fill="#BAE6FD"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">AI价差</span>
+          <span class="brand__tag">变更日志</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="系统导航">
+        <a href="https://18513071183.github.io/ai-price-compare-site/" class="nav-link">← 返回主站比价</a>
+        <a href="./index.html" class="nav-link">价格历史折线图</a>
+        <a href="../search-compare/index.html" class="nav-link">搜索对比</a>
+        <a href="./changelog.html" class="nav-link is-active">价格变更日志</a>
+      </nav>
+
+      <div class="header__controls">
+        <button id="currency-toggle" type="button" class="icon-pill" aria-pressed="false" title="切换显示人民币参考换算">
+          <span class="icon-pill__label">USD</span>
+        </button>
+
+        <button id="theme-toggle" type="button" class="icon-pill" aria-label="切换深色或浅色主题">
+          <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+          <span id="theme-toggle-text" class="icon-pill__label">浅色</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="mobile-nav" aria-label="移动端快捷切换">
+      <a href="./index.html">价格历史折线图</a>
+      <a href="./changelog.html" class="is-active">价格变更日志</a>
+      <a href="https://18513071183.github.io/ai-price-compare-site/">返回主站 ↗</a>
+    </nav>
+
+    <section class="hero">
+      <div class="trust-pill">数据源与 history-data.json 实时同步 · 仅记录官方直购与正规苹果 App Store 变动</div>
+      <h1 class="hero__title">海外 AI 会员官方价格变更日志</h1>
+      <p class="hero__subtitle">
+        按日期倒序追踪 26 个官方套餐的网页版与美区苹果 App Store 调价记录（旧价 → 新价、涨跌幅与官方来源）。最近全量核验日期：<time id="meta-verified-date" class="tabular">2026-12-29</time>。
+      </p>
+
+      <!-- 醒目示例口径声明（当历史数据全部切换为实测点时自动隐藏） -->
+      <div id="cl-example-banner" class="example-banner" role="note">
+        <div class="example-banner__text">
+          <strong>口径声明 — 示例变更条目非真实历史调价：</strong>
+          <span>以下列表中标有 <strong>「示例数据，非真实历史价格」</strong> 的旧价对比条目均来自 <code>history-data.json</code> 的演示前序点（<code>is_example=true</code>），仅用于验证涨跌幅计算与筛选交互；2026-12-29 当日现价为真实核验基准。</span>
+        </div>
+        <a href="./index.html" class="btn btn--xs btn--outline">返回折线图对比 →</a>
+      </div>
+    </section>
+
+    <!-- 汇总 4 格统计 -->
+    <section class="kpi-grid" aria-label="变更日志概览">
+      <div class="kpi-card">
+        <div id="cl-kpi-total-label" class="kpi-card__label">示例调价变动条数</div>
+        <div id="cl-kpi-total" class="kpi-card__value kpi-card__value--brand tabular">--</div>
+        <div id="cl-kpi-total-sub" class="kpi-card__sub">含降价与涨价记录</div>
+      </div>
+
+      <div class="kpi-card">
+        <div id="cl-kpi-drop-label" class="kpi-card__label">降价条目数（含示例）</div>
+        <div id="cl-kpi-drop" class="kpi-card__value kpi-card__value--emerald tabular">--</div>
+        <div class="kpi-card__sub">旧价高于新价</div>
+      </div>
+
+      <div class="kpi-card">
+        <div id="cl-kpi-hike-label" class="kpi-card__label">涨价条目数（含示例）</div>
+        <div id="cl-kpi-hike" class="kpi-card__value kpi-card__value--rose tabular">--</div>
+        <div class="kpi-card__sub">含苹果溢价上调记录</div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-card__label">已建档官方套餐</div>
+        <div id="cl-kpi-plans" class="kpi-card__value tabular">--</div>
+        <div class="kpi-card__sub">2026-12-29 全量核验基准</div>
+      </div>
+    </section>
+
+    <!-- 多维筛选栏 -->
+    <section class="panel-card" aria-label="变更日志筛选条件">
+      <div class="changelog-filters">
+        <div class="search-wrap">
+          <svg class="search-wrap__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input
+            id="cl-search"
+            type="search"
+            class="text-input text-input--search"
+            placeholder="搜索套餐、日期或备注..."
+            aria-label="搜索变更记录"
+          >
+        </div>
+
+        <div>
+          <label for="cl-plan-select" class="sr-only">按套餐筛选</label>
+          <select id="cl-plan-select" class="select-input"></select>
+        </div>
+
+        <div>
+          <label for="cl-channel-select" class="sr-only">按渠道筛选</label>
+          <select id="cl-channel-select" class="select-input">
+            <option value="all" selected>全部渠道（网页+苹果）</option>
+            <option value="web">仅网页版</option>
+            <option value="apple">仅苹果 App 版</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="cl-direction-select" class="sr-only">按涨跌筛选</label>
+          <select id="cl-direction-select" class="select-input">
+            <option value="all" selected>全部涨跌类型</option>
+            <option value="drop">仅看降价 ↓</option>
+            <option value="hike">仅看涨价 ↑</option>
+            <option value="flat">仅看持平核验</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="toolbar-row">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
+          <label for="cl-scope-select" style="font-size:13px;font-weight:600;color:var(--text-secondary);">数据口径：</label>
+          <select id="cl-scope-select" class="select-input" style="width:auto;height:34px;font-size:13px;">
+            <option value="all" selected>全部记录（含示例演示）</option>
+            <option value="example">仅看示例对比条目</option>
+            <option value="real">仅看双端实测变更</option>
+          </select>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px;">
+          <span id="cl-summary" class="section-sub tabular">--</span>
+          <button id="cl-reset-btn" type="button" class="btn btn--xs btn--outline">重置筛选</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 变更记录表格 -->
+    <section class="table-section" aria-label="价格变更明细表">
+      <div class="table-card">
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>日期</th>
+                <th>套餐</th>
+                <th>渠道</th>
+                <th>旧价 → 新价</th>
+                <th>涨跌幅</th>
+                <th>口径与说明</th>
+                <th>来源与操作</th>
+              </tr>
+            </thead>
+            <tbody id="cl-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div>
+        <strong>AI价差 · 官方价格变更日志</strong>
+        <p class="footer__disclaimer">
+          免责声明：本页自动读取 <code>history-data.json</code> 生成；实测官方价核验日期为 <span id="footer-verified-date">2026-12-29</span>，美区苹果 App Store 价格可能因地区税率与汇率不同而异。仅做官方/正规渠道，不含代充与成品号。
+        </p>
+      </div>
+      <div class="footer__meta">
+        <div class="footer__links">
+          <a href="https://18513071183.github.io/ai-price-compare-site/">主站首页 ↗</a>
+          <a href="./index.html">价格折线图</a>
+          <a href="./changelog.html">变更日志</a>
+          <a href="./history-data.json" target="_blank" rel="noopener">查看 JSON</a>
+        </div>
+        <p style="margin:6px 0 0;">© 2026 AI价差 · 纯静态零依赖模块</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./fallback-data.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

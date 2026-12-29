@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>降价与额度重置订阅提醒 — AI价差（占位骨架）</title>
+  <meta name="description" content="订阅 AI价差官方价格监控提醒：第一时间获取 ChatGPT、Claude、Gemini、Cursor 等海外 AI 会员官方降价、年付优惠截止与假期额度重置/翻倍通知。仅限官方渠道，绝不推送代充与垃圾广告。">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F8FAFC">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#090D16">
+  <link rel="canonical" href="https://18513071183.github.io/ai-price-compare-site/monetization/subscribe.html">
+  <link rel="stylesheet" href="./monetization.css">
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('aijiacha-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+
+  <style>
+    .benefit-card__icon {
+      width: 40px; height: 40px; border-radius: 10px;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-size: 18px; margin-bottom: 10px;
+    }
+    .benefit-card__title { margin: 0 0 6px; font-size: 17px; font-weight: 800; }
+    .benefit-card__desc { margin: 0; font-size: 13.5px; color: var(--text-secondary); }
+    .success-box {
+      padding: 20px; border-radius: var(--radius-lg);
+      background: var(--emerald-soft); border: 1px solid var(--emerald-border);
+    }
+    .success-box__title { margin: 0 0 8px; font-size: 18px; font-weight: 800; color: var(--emerald); }
+    .success-box__meta { margin: 0 0 12px; font-size: 13.5px; color: var(--text-primary); }
+    .tier-head-price { font-size: 22px; font-weight: 800; margin-top: 4px; }
+    .privacy-box {
+      padding: 18px; border-radius: var(--radius-lg);
+      background: var(--bg-surface); border: 1px dashed var(--border-strong);
+      font-size: 13.5px; color: var(--text-secondary);
+    }
+    .privacy-box ul { margin: 8px 0 0; padding-left: 18px; }
+    .privacy-box li { margin-bottom: 5px; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header__inner">
+      <a href="../index.html" class="brand" aria-label="AI价差首页占位">
+        <svg class="brand__logo" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#2563EB"/>
+          <path d="M16 42L28 22L36 33L48 18" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M40 18H48V26" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="16" y="47" width="32" height="4" rx="2" fill="#BAE6FD"/>
+        </svg>
+        <span class="brand__name">AI价差</span>
+        <span class="brand__tag">订阅提醒</span>
+      </a>
+
+      <nav class="main-nav" aria-label="变现骨架页导航">
+        <a href="./subscribe.html" class="nav-link is-current">降价订阅页</a>
+        <a href="./invite.html" class="nav-link">Muse 邀请码页</a>
+        
+        <a href="../seo-pages/claude.html" class="nav-link">品类 SEO 页</a>
+      </nav>
+
+      <button id="theme-toggle" type="button" class="icon-pill" aria-label="切换深浅色主题">
+        <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+        <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+        </svg>
+        <span id="theme-toggle-text">浅色</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero + 3 大核心卖点 -->
+    <section class="hero">
+      <div class="container">
+        <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+          <span class="pill pill--emerald">仅推送官方/正规渠道动态 · 拒绝代充与卡密</span>
+          <span class="pill pill--amber">骨架占位版（未接真实后端与支付）</span>
+        </div>
+        <h1 class="hero__title">不错过每一次官方降价、限时优惠与免费额度重置</h1>
+        <p class="hero__lead">
+          海外 AI 会员调价、苹果内购价差变化与假期翻倍窗口往往转瞬即逝。留下邮箱，只推送你勾选平台的真实变动，绝不发送垃圾营销邮件。
+        </p>
+
+        <div class="grid-3" style="margin-top:20px;">
+          <article class="card">
+            <div class="benefit-card__icon" style="background:var(--emerald-soft);color:var(--emerald);" aria-hidden="true">↓</div>
+            <h2 class="benefit-card__title">官方降价 &amp; 苹果税变动提醒</h2>
+            <p class="benefit-card__desc">追踪 Google AI Ultra 降价、Claude Max / Cursor 网页与苹果 App Store 价差波动，买前先避坑。</p>
+          </article>
+          <article class="card">
+            <div class="benefit-card__icon" style="background:var(--amber-soft);color:var(--amber);" aria-hidden="true">⏱</div>
+            <h2 class="benefit-card__title">官方优惠截止前预警</h2>
+            <p class="benefit-card__desc">年付折扣、高校教育免费认证、官方限时活动到期前 24 小时发送精简提醒，不再事后拍大腿。</p>
+          </article>
+          <article class="card">
+            <div class="benefit-card__icon" style="background:var(--violet-soft);color:var(--violet);" aria-hidden="true">↻</div>
+            <h2 class="benefit-card__title">额度重置 / 翻倍 / 加量通知</h2>
+            <p class="benefit-card__desc">第一时间同步 Antigravity Gemini 额度重置、Claude 假期 2x 翻倍、Codex 假期重置等高价值窗口。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 邮箱收集表单（接口地址占位配置） -->
+    <section id="subscribe-box" class="section section--tinted">
+      <div class="container">
+        <div class="card card--accent">
+          <div class="section-head">
+            <div class="section-eyebrow">EMAIL ALERT SUBSCRIPTION</div>
+            <h2 class="section-title">订阅你的专属 AI 官方价格提醒</h2>
+            <p class="section-desc">
+              前端已完成格式校验、多选偏好与成功状态流转；上线时只需将脚本顶部的 <code>API_CONFIG.endpoint</code> 替换为 Cloudflare Workers / Supabase 真实接口即可。
+            </p>
+          </div>
+
+          <!-- 表单主体 -->
+          <form id="alert-subscribe-form" novalidate>
+            <!-- Honeypot 反机器人隐藏蜜罐字段（真实用户不可见） -->
+            <div style="position:absolute;left:-9999px;" aria-hidden="true">
+              <label for="website-hp">Leave blank</label>
+              <input id="website-hp" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="field">
+              <label for="sub-email" class="field__label">接收提醒的电子邮箱 *</label>
+              <input
+                id="sub-email"
+                name="email"
+                type="email"
+                class="text-input"
+                placeholder="例如：you@example.com"
+                autocomplete="email"
+                required
+              >
+            </div>
+
+            <div class="field">
+              <span class="field__label">想收到哪类提醒？（至少选 1 项）*</span>
+              <div class="chip-group">
+                <label class="check-chip"><input type="checkbox" name="alertType" value="price_drop" checked><span>官方降价 / 苹果税变动</span></label>
+                <label class="check-chip"><input type="checkbox" name="alertType" value="deal_expiry" checked><span>官方优惠截止预警</span></label>
+                <label class="check-chip"><input type="checkbox" name="alertType" value="quota_reset" checked><span>额度重置 / 假期翻倍</span></label>
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="field__label">重点关注的 AI 平台（可多选，默认全选）</span>
+              <div class="chip-group">
+                <label class="check-chip"><input type="checkbox" name="service" value="ChatGPT" checked><span>ChatGPT</span></label>
+                <label class="check-chip"><input type="checkbox" name="service" value="Claude" checked><span>Claude</span></label>
+                <label class="check-chip"><input type="checkbox" name="service" value="Gemini" checked><span>Gemini</span></label>
+                <label class="check-chip"><input type="checkbox" name="service" value="Grok" checked><span>Grok</span></label>
+                <label class="check-chip"><input type="checkbox" name="service" value="Cursor" checked><span>Cursor</span></label>
+                <label class="check-chip"><input type="checkbox" name="service" value="Perplexity" checked><span>Perplexity</span></label>
+                <label class="check-chip"><input type="checkbox" name="service" value="Copilot" checked><span>Copilot</span></label>
+                <label class="check-chip"><input type="checkbox" name="service" value="Kimi" checked><span>Kimi</span></label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label style="display:flex;align-items:flex-start;gap:8px;font-size:13px;color:var(--text-secondary);cursor:pointer;">
+                <input id="privacy-agree" type="checkbox" style="margin-top:4px;accent-color:var(--brand);" required>
+                <span>我已阅读下方「隐私说明（占位）」，同意接收经双重确认（Double Opt-In）后的 AI 官方价格与额度动态邮件，并知晓可随时一键退订。</span>
+              </label>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px;">
+              <button id="submit-btn" type="submit" class="btn btn--primary btn--lg">立即订阅免费提醒</button>
+              <span style="font-size:12.5px;color:var(--text-muted);">
+                占位接口：<code id="endpoint-preview">https://api.aijiacha.example.com/v1/subscribe</code>
+              </span>
+            </div>
+            <p id="form-feedback" class="form-msg" role="status" aria-live="polite"></p>
+          </form>
+
+          <!-- 提交成功状态（默认隐藏，提交后展示） -->
+          <div id="subscribe-success" class="success-box" hidden>
+            <h3 class="success-box__title">订阅申请已提交（前端占位演示成功）</h3>
+            <p id="success-summary" class="success-box__meta"></p>
+            <p style="margin:0 0 14px;font-size:13px;color:var(--text-secondary);">
+              <strong>上线接后端后的真实流程：</strong>系统会向该邮箱发送一封「确认订阅邮件（Double Opt-In）」，点击确认链接后才正式生效；当前未接后端，仅演示前端校验与本地记录。
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;">
+              <button id="reset-form-btn" type="button" class="btn btn--outline btn--sm">修改邮箱 / 再次测试</button>
+              <a href="./invite.html" class="btn btn--primary btn--sm">顺便领取 Muse 邀请码 6PB1R2 →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 免费版 vs 付费版权益对比表（价格占位，不接支付） -->
+    <section id="plans-compare" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">FREE VS PRO PREVIEW</div>
+          <h2 class="section-title">免费版 vs 付费 Pro 提醒权益对比（占位方案）</h2>
+          <p class="section-desc">以下付费档位仅用于产品规划与用户需求验证占位，<strong>暂未定价、暂未接入任何真实支付渠道</strong>。</p>
+        </div>
+
+        <div class="table-wrap">
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>核心权益维度</th>
+                  <th>
+                    <div>免费订阅版</div>
+                    <div class="tier-head-price tabular" style="color:var(--emerald);">¥0 / 永久</div>
+                  </th>
+                  <th>
+                    <div>Pro 进阶提醒版（规划占位）</div>
+                    <div class="tier-head-price tabular" style="color:var(--brand);">¥XX / 月 · ¥XX / 年（待定）</div>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>8 大官方平台监控</strong></td>
+                  <td>全部覆盖（26 档官方套餐）</td>
+                  <td>全部覆盖 + 自定义重点监控清单</td>
+                </tr>
+                <tr>
+                  <td><strong>推送时效</strong></td>
+                  <td>每日 / 每周精简汇总邮件</td>
+                  <td>监测到变动后 15 分钟内实时触发（占位）</td>
+                </tr>
+                <tr>
+                  <td><strong>推送渠道</strong></td>
+                  <td>电子邮箱</td>
+                  <td>邮箱 + 微信服务号 / Telegram / Webhook（规划中）</td>
+                </tr>
+                <tr>
+                  <td><strong>价格阈值自定义</strong></td>
+                  <td>系统默认重大调价触发</td>
+                  <td>支持自定义目标月价与苹果溢价阈值</td>
+                </tr>
+                <tr>
+                  <td><strong>历史价格与导出</strong></td>
+                  <td>在线查看近 6 个月折线图</td>
+                  <td>完整历史导出 CSV / JSON（规划中）</td>
+                </tr>
+                <tr>
+                  <td><strong>站点广告展示</strong></td>
+                  <td>常规合规展示位</td>
+                  <td>免广告纯净阅读（规划中）</td>
+                </tr>
+                <tr>
+                  <td><strong>当前状态</strong></td>
+                  <td><a href="#subscribe-box" class="btn btn--primary btn--sm">免费登记提醒</a></td>
+                  <td><button type="button" class="btn btn--muted btn--sm" disabled>规划占位中 · 暂未开放支付</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section section--tinted">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">FAQ</div>
+          <h2 class="section-title">订阅提醒常见问题（5 问）</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-item__q">1. 订阅邮件提醒真的免费吗？以后会不会强行扣费？</summary>
+            <p class="faq-item__a">基础邮件提醒永久免费且不需要绑定任何银行卡或支付方式。页面中的 Pro 进阶档目前仅作未来功能规划占位，未接入任何支付系统，绝不会产生自动扣费。</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__q">2. 邮件发送频率高吗？会不会天天发垃圾广告？</summary>
+            <p class="faq-item__a">低频高信噪比原则：没有实质官方价格变动、优惠临期或额度重置动态时不发邮件；有变动时按每日/每周精简摘要推送，绝不发送与 AI 官方订阅无关的推广垃圾邮件。</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__q">3. 你们会推送低价代充、合租拼车或成品号促销吗？</summary>
+            <p class="faq-item__a">绝不会。AI价差严守「仅官方/正规渠道」原则，所有提醒内容均附带对应 AI 厂商官网或正规应用商店的公开来源链接。</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__q">4. 不想再收到邮件时怎么退订？</summary>
+            <p class="faq-item__a">接入后端发信后，每一封提醒邮件底部及邮件头（List-Unsubscribe）都会提供专属「一键退订」链接，无需登录，点击一次即刻停止发送并标记退订状态。</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__q">5. 为什么现在提交后会提示「前端占位演示」？</summary>
+            <p class="faq-item__a">本页面目前处于纯静态骨架阶段，已预留完整接口地址配置（<code>API_CONFIG.endpoint</code>）与字段格式，待按同目录 <code>backend-plan.md</code> 部署 Cloudflare Workers + D1 + Resend 后即可一键切换为正式模式。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 隐私说明占位 -->
+    <section id="privacy" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">PRIVACY NOTICE (PLACEHOLDER)</div>
+          <h2 class="section-title">隐私与数据保护说明（占位条款）</h2>
+        </div>
+
+        <div class="privacy-box">
+          <strong>【上线前请根据正式运营主体与适用法域完善本条款】</strong>
+          <ul>
+            <li><strong>最小化收集：</strong>本服务仅收集你主动提交的电子邮箱地址及订阅偏好标签（关注平台与提醒类型），不收集姓名、手机号、支付卡号或任何账号密码。</li>
+            <li><strong>用途限定：</strong>邮箱仅用于发送经你双重确认（Double Opt-In）后的 AI 官方价格变动、优惠截止与额度重置通知，绝不向任何第三方出售、出租或共享订阅者列表。</li>
+            <li><strong>存储与安全：</strong>正式上线后拟存储于加密托管数据库（如 Cloudflare D1 / Supabase），退订链接采用 HMAC 签名令牌防止他人恶意操作。</li>
+            <li><strong>随时撤回与删除：</strong>你可随时通过每封邮件底部的一键退订链接停止接收，或致信站长联系邮箱（<code>privacy@aijiacha.example.com</code> 占位）申请彻底删除邮箱记录。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <span>AI价差 · 订阅提醒落地页骨架（占位未接后端/支付）</span>
+      <div class="footer__links">
+        <a href="../index.html">主站首页（占位）</a>
+        <a href="./invite.html">Muse 邀请码页</a>
+        
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // ================================================================
+      // 后端接口占位配置区（上线接 Cloudflare Workers / Supabase 时修改此处）
+      // ================================================================
+      var API_CONFIG = {
+        mode: 'placeholder', // 接通后端后改为 'live'
+        endpoint: 'https://api.aijiacha.example.com/v1/subscribe',
+        storageKey: 'aijiacha-subscribe-demo'
+      };
+
+      var ALERT_LABELS = {
+        price_drop: '官方降价 / 苹果税变动',
+        deal_expiry: '官方优惠截止预警',
+        quota_reset: '额度重置 / 假期翻倍'
+      };
+
+      function syncTheme() {
+        var cur = document.documentElement.getAttribute('data-theme') || 'light';
+        var label = document.getElementById('theme-toggle-text');
+        if (label) label.textContent = cur === 'dark' ? '深色' : '浅色';
+      }
+
+      document.addEventListener('DOMContentLoaded', function () {
+        syncTheme();
+
+        var endpointPreview = document.getElementById('endpoint-preview');
+        if (endpointPreview) endpointPreview.textContent = API_CONFIG.endpoint;
+
+        document.getElementById('theme-toggle').addEventListener('click', function () {
+          var cur = document.documentElement.getAttribute('data-theme') || 'light';
+          var next = cur === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('aijiacha-theme', next); } catch (e) {}
+          syncTheme();
+        });
+
+        var form = document.getElementById('alert-subscribe-form');
+        var emailInput = document.getElementById('sub-email');
+        var agreeBox = document.getElementById('privacy-agree');
+        var hpInput = document.getElementById('website-hp');
+        var feedback = document.getElementById('form-feedback');
+        var successBox = document.getElementById('subscribe-success');
+        var successSummary = document.getElementById('success-summary');
+        var resetBtn = document.getElementById('reset-form-btn');
+        var submitBtn = document.getElementById('submit-btn');
+
+        function setErr(msg) {
+          feedback.textContent = msg;
+          feedback.className = 'form-msg form-msg--err';
+        }
+
+        function showSuccess(payload) {
+          form.hidden = true;
+          successBox.hidden = false;
+          var typeNames = payload.alertTypes.map(function (t) { return ALERT_LABELS[t] || t; }).join('、');
+          var svcNames = payload.services.length ? payload.services.join(' / ') : '全平台';
+          successSummary.textContent =
+            '登记邮箱：' + payload.email + ' ｜ 提醒类型：' + typeNames + ' ｜ 关注服务：' + svcNames + '。';
+        }
+
+        form.addEventListener('submit', async function (evt) {
+          evt.preventDefault();
+          feedback.textContent = '';
+
+          // 蜜罐命中静默拦截
+          if (hpInput && hpInput.value.trim()) {
+            setErr('校验异常，请刷新页面后重试。');
+            return;
+          }
+
+          var email = emailInput.value.trim();
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+            setErr('请输入格式正确的电子邮箱地址（例如 you@example.com）。');
+            emailInput.focus();
+            return;
+          }
+
+          var alertTypes = Array.from(form.querySelectorAll('input[name="alertType"]:checked')).map(function (el) {
+            return el.value;
+          });
+          if (!alertTypes.length) {
+            setErr('请至少勾选 1 项提醒类型。');
+            return;
+          }
+
+          if (!agreeBox.checked) {
+            setErr('请先勾选同意隐私说明（占位）与双重确认机制。');
+            agreeBox.focus();
+            return;
+          }
+
+          var services = Array.from(form.querySelectorAll('input[name="service"]:checked')).map(function (el) {
+            return el.value;
+          });
+
+          var payload = {
+            email: email,
+            alertTypes: alertTypes,
+            services: services,
+            sourcePage: 'subscribe.html',
+            submittedAt: new Date().toISOString()
+          };
+
+          if (API_CONFIG.mode === 'live') {
+            submitBtn.disabled = true;
+            submitBtn.textContent = '提交中...';
+            try {
+              var resp = await fetch(API_CONFIG.endpoint, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+              });
+              if (!resp.ok) throw new Error('HTTP ' + resp.status);
+              showSuccess(payload);
+            } catch (err) {
+              setErr('提交失败（' + err.message + '），请稍后重试。');
+            } finally {
+              submitBtn.disabled = false;
+              submitBtn.textContent = '立即订阅免费提醒';
+            }
+            return;
+          }
+
+          // 占位模式：仅本地演示存储与成功态切换
+          try {
+            localStorage.setItem(API_CONFIG.storageKey, JSON.stringify(payload));
+          } catch (e) {}
+          showSuccess(payload);
+        });
+
+        resetBtn.addEventListener('click', function () {
+          successBox.hidden = true;
+          form.hidden = false;
+          feedback.textContent = '';
+          emailInput.focus();
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
