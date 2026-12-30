@@ -5,7 +5,7 @@
 window.__AIJC_HISTORY_FALLBACK__ = {
   "meta": {
     "site_name": "AI价差",
-    "main_site_url": "https://quotawatch.github.io/ai-price-compare-site/",
+    "main_site_url": "https://18513071183.github.io/ai-price-compare/",
     "verified_date": "2026-12-29",
     "total_plans": 26,
     "total_channel_series": 52,

@@ -1,0 +1,196 @@
+<!-- ==========================================================================
+     AI价差 — 额度动态区 HTML 片段 (quota-updates.html)
+     用途：并入公开站（https://quotawatch.github.io/ai-price-compare-site/）
+          首页的「额度动态 · 重置 / 翻倍 / 加量」区块；结构化数据见同目录 quota-updates.json。
+     更新日期：2026-12-30（含本次新增 3 项 + 保留 2 项未过期动态，无虚构价格或优惠）
+     ========================================================================== -->
+<section id="quota-updates" class="quota-updates-fragment" aria-labelledby="quota-updates-title">
+  <style>
+    .quota-updates-fragment {
+      --qu-surface: var(--bg-surface, #ffffff);
+      --qu-subtle: var(--bg-surface-subtle, #f8fafc);
+      --qu-border: var(--border-subtle, #e2e8f0);
+      --qu-text: var(--text-primary, #0f172a);
+      --qu-secondary: var(--text-secondary, #475569);
+      --qu-muted: var(--text-muted, #64748b);
+      --qu-brand: var(--brand, #2563eb);
+      --qu-brand-soft: var(--brand-soft, rgba(37, 99, 235, 0.1));
+      --qu-emerald: var(--emerald, #059669);
+      --qu-emerald-soft: var(--emerald-soft, rgba(5, 150, 105, 0.12));
+      --qu-amber: var(--amber, #b45309);
+      --qu-amber-soft: var(--amber-soft, rgba(217, 119, 6, 0.12));
+      font-family: var(--font-sans, "PingFang SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif);
+      color: var(--qu-text);
+      margin: 24px 0;
+    }
+    .quota-updates-fragment__head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .quota-updates-fragment__title {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 800;
+    }
+    .quota-updates-fragment__meta {
+      font-size: 12.5px;
+      color: var(--qu-muted);
+    }
+    .quota-updates-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .quota-update-card {
+      background: var(--qu-surface);
+      border: 1px solid var(--qu-border);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .quota-update-card--new {
+      border-color: var(--qu-emerald);
+    }
+    .quota-update-card__top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .quota-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 9px;
+      border-radius: 9999px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .quota-pill--emerald { color: var(--qu-emerald); background: var(--qu-emerald-soft); }
+    .quota-pill--amber { color: var(--qu-amber); background: var(--qu-amber-soft); }
+    .quota-pill--brand { color: var(--qu-brand); background: var(--qu-brand-soft); }
+    .quota-update-card__title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 800;
+      line-height: 1.35;
+    }
+    .quota-update-card__desc {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: var(--qu-secondary);
+    }
+    .quota-update-card__foot {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid var(--qu-border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--qu-muted);
+    }
+    .quota-update-card__foot a {
+      color: var(--qu-brand);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .quota-update-card__foot a:hover { text-decoration: underline; }
+  </style>
+
+  <div class="quota-updates-fragment__head">
+    <h2 id="quota-updates-title" class="quota-updates-fragment__title">额度动态 · 重置 / 翻倍 / 假期加量</h2>
+    <span class="quota-updates-fragment__meta">更新时间：2026-12-30 ｜ 仅收录官方正规渠道动态</span>
+  </div>
+
+  <div class="quota-updates-grid">
+    <!-- 新增项 1：Codex 再重置 -->
+    <article class="quota-update-card quota-update-card--new" data-quota-id="codex-reset-2026-12-29">
+      <div class="quota-update-card__top">
+        <span class="quota-pill quota-pill--emerald">新增 · 再重置</span>
+        <span class="quota-pill quota-pill--brand">自动到账</span>
+      </div>
+      <h3 class="quota-update-card__title">Codex：美西时间 2026-12-29 再重置</h3>
+      <p class="quota-update-card__desc">
+        美西时间 <strong>2026-12-29</strong> 再次重置配额，<strong>自动到账，只回满、不叠加</strong>，无需手动领取。
+      </p>
+      <div class="quota-update-card__foot">
+        <span>时区：美西时间 (PST / UTC-8)</span>
+        <a href="./seo-pages/chatgpt.html#deals-quota">查看详情 →</a>
+      </div>
+    </article>
+
+    <!-- 新增项 2：Perplexity 假期 100,000 credits -->
+    <article class="quota-update-card quota-update-card--new" data-quota-id="perplexity-holiday-100k-credits">
+      <div class="quota-update-card__top">
+        <span class="quota-pill quota-pill--emerald">新增 · 假期加量</span>
+        <span class="quota-pill quota-pill--amber">至 2027-01-03 15:59</span>
+      </div>
+      <h3 class="quota-update-card__title">Perplexity：假期 100,000 credits</h3>
+      <p class="quota-update-card__desc">
+        假期开放 <strong>100,000 credits</strong> 额度福利，有效期至<strong>北京时间 2027-01-03 15:59</strong>。
+      </p>
+      <div class="quota-update-card__foot">
+        <span>时区：北京时间 (CST / UTC+8)</span>
+        <a href="./seo-pages/perplexity.html#deals-quota">查看详情 →</a>
+      </div>
+    </article>
+
+    <!-- 新增项 3：Grok Bot 周限额翻倍 -->
+    <article class="quota-update-card quota-update-card--new" data-quota-id="grok-bot-weekly-limit-2x">
+      <div class="quota-update-card__top">
+        <span class="quota-pill quota-pill--emerald">新增 · 周限额翻倍</span>
+        <span class="quota-pill quota-pill--amber">至 2027-01-04</span>
+      </div>
+      <h3 class="quota-update-card__title">Grok Bot：周限额翻倍</h3>
+      <p class="quota-update-card__desc">
+        <strong>Grok Bot 周限额翻倍</strong>活动进行中，有效期至 <strong>2027-01-04</strong>（以官方公告截止时刻为准）。
+      </p>
+      <div class="quota-update-card__foot">
+        <span>截止日期：2027-01-04</span>
+        <a href="./seo-pages/grok.html#deals-quota">查看详情 →</a>
+      </div>
+    </article>
+
+    <!-- 保留未过期项 4：Claude 假期用量翻倍 -->
+    <article class="quota-update-card" data-quota-id="claude-holiday-2x-usage">
+      <div class="quota-update-card__top">
+        <span class="quota-pill quota-pill--brand">进行中 · 2x 翻倍</span>
+        <span class="quota-pill quota-pill--amber">至 2027-01-02 23:59</span>
+      </div>
+      <h3 class="quota-update-card__title">Claude：假期用量翻倍</h3>
+      <p class="quota-update-card__desc">
+        Anthropic 假期面向官方 Pro 与 Max 个人订阅开放 2 倍用量上限（含 Claude Code），至北京时间 2027-01-02 23:59。
+      </p>
+      <div class="quota-update-card__foot">
+        <span>时区：北京时间 (CST / UTC+8)</span>
+        <a href="./seo-pages/claude.html#deals-quota">查看详情 →</a>
+      </div>
+    </article>
+
+    <!-- 保留未过期项 5：Antigravity Gemini 额度重置 -->
+    <article class="quota-update-card" data-quota-id="antigravity-gemini-quota-reset">
+      <div class="quota-update-card__top">
+        <span class="quota-pill quota-pill--brand">生效中 · 周期重置</span>
+        <span>2026-12-28 起</span>
+      </div>
+      <h3 class="quota-update-card__title">Antigravity Gemini：额度重置</h3>
+      <p class="quota-update-card__desc">
+        Antigravity 内的 Gemini 模型配额已于 2026-12-28 触发新一轮周期重置，已耗额度清零并恢复满额可用。
+      </p>
+      <div class="quota-update-card__foot">
+        <span>时区：北京时间 (CST / UTC+8)</span>
+        <a href="./seo-pages/gemini.html#deals-quota">查看详情 →</a>
+      </div>
+    </article>
+  </div>
+</section>
