@@ -40,9 +40,9 @@
         code: '6PB1R2',
         rule: '加入 48 小时内在设置里兑换',
         description: '复制专属邀请码 6PB1R2，注册并加入 Muse 后 48 小时内前往「设置」页兑换，即可激活官方新成员邀请权益。',
-        ctaText: '前往 Muse 官网（推广位占位）',
-        url: 'https://example.com/partner/muse?invite=6PB1R2',
-        isPlaceholderUrl: true
+        ctaText: '前往 Muse 官网',
+        url: 'https://muse.ai/join',
+        isPlaceholderUrl: false
       },
       partnerSlots: [
         {
@@ -53,25 +53,7 @@
           ctaText: '复制 6PB1R2',
           action: 'copy',
           copyValue: '6PB1R2',
-          url: 'https://example.com/partner/muse?invite=6PB1R2'
-        },
-        {
-          id: 'partner-official-tools',
-          badge: '推广链接位占位',
-          title: '正规海外订阅支付 / 云服务返佣位',
-          description: '预留给合规银行外币卡、官方云平台或开发者工具 Affiliate 链接（严禁代充、黑卡与成品号）。',
-          ctaText: '配置推广链接',
-          action: 'link',
-          url: 'https://example.com/partner/slot-payment-tools'
-        },
-        {
-          id: 'partner-brand-collab',
-          badge: '推广链接位占位',
-          title: 'AI 厂商官方首发优惠 / 教育通道合作位',
-          description: '预留给官方限时活动页、学生认证福利或年度订阅专属合作直链，可在 data.json 中一键替换。',
-          ctaText: '查看合作说明',
-          action: 'link',
-          url: 'https://example.com/partner/slot-official-promo'
+          url: 'https://muse.ai/join'
         }
       ]
     },
@@ -1122,7 +1104,7 @@
 
         return (
           '<article class="' + cardClass + '">' +
-          '  <div><span class="pill ' + badgeTone + '">' + escapeHtml(slot.badge || '推广位占位') + '</span></div>' +
+          '  <div><span class="pill ' + badgeTone + '">' + escapeHtml(slot.badge || '推荐') + '</span></div>' +
           '  <h3 class="partner-card__title">' + escapeHtml(slot.title || '') + '</h3>' +
           '  <p class="partner-card__desc">' + escapeHtml(slot.description || '') + '</p>' +
           '  <div>' + actionHtml + '</div>' +

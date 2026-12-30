@@ -178,14 +178,14 @@
             <div class="field">
               <label style="display:flex;align-items:flex-start;gap:8px;font-size:13px;color:var(--text-secondary);cursor:pointer;">
                 <input id="privacy-agree" type="checkbox" style="margin-top:4px;accent-color:var(--brand);" required>
-                <span>我已阅读下方「隐私说明（占位）」，同意接收经双重确认（Double Opt-In）后的 AI 官方价格与额度动态邮件，并知晓可随时一键退订。</span>
+                <span>我已阅读下方「隐私说明」，同意接收经双重确认（Double Opt-In）后的 AI 官方价格与额度动态邮件，并知晓可随时一键退订。</span>
               </label>
             </div>
 
             <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px;">
               <button id="submit-btn" type="submit" class="btn btn--primary btn--lg">立即订阅免费提醒</button>
               <span style="font-size:12.5px;color:var(--text-muted);">
-                占位接口：<code id="endpoint-preview">https://api.aijiacha.example.com/v1/subscribe</code>
+                订阅接口：<code id="endpoint-preview">（订阅接口即将开通）</code>
               </span>
             </div>
             <p id="form-feedback" class="form-msg" role="status" aria-live="polite"></p>
@@ -241,7 +241,7 @@
                 <tr>
                   <td><strong>推送时效</strong></td>
                   <td>每日 / 每周精简汇总邮件</td>
-                  <td>监测到变动后 15 分钟内实时触发（占位）</td>
+                  <td>监测到变动后 15 分钟内实时触发</td>
                 </tr>
                 <tr>
                   <td><strong>推送渠道</strong></td>
@@ -322,7 +322,7 @@
             <li><strong>最小化收集：</strong>本服务仅收集你主动提交的电子邮箱地址及订阅偏好标签（关注平台与提醒类型），不收集姓名、手机号、支付卡号或任何账号密码。</li>
             <li><strong>用途限定：</strong>邮箱仅用于发送经你双重确认（Double Opt-In）后的 AI 官方价格变动、优惠截止与额度重置通知，绝不向任何第三方出售、出租或共享订阅者列表。</li>
             <li><strong>存储与安全：</strong>正式上线后拟存储于加密托管数据库（如 Cloudflare D1 / Supabase），退订链接采用 HMAC 签名令牌防止他人恶意操作。</li>
-            <li><strong>随时撤回与删除：</strong>你可随时通过每封邮件底部的一键退订链接停止接收，或致信站长联系邮箱（<code>privacy@aijiacha.example.com</code> 占位）申请彻底删除邮箱记录。</li>
+            <li><strong>随时撤回与删除：</strong>你可随时通过每封邮件底部的一键退订链接停止接收，或致信站长联系邮箱（<code>站长邮箱即将公布</code> 占位）申请彻底删除邮箱记录。</li>
           </ul>
         </div>
       </div>
@@ -333,7 +333,7 @@
     <div class="container footer__inner">
       <span>AI价差 · 订阅提醒落地页骨架（占位未接后端/支付）</span>
       <div class="footer__links">
-        <a href="../index.html">主站首页（占位）</a>
+        <a href="../index.html">主站首页</a>
         <a href="./invite.html">Muse 邀请码页</a>
         
       </div>
@@ -351,7 +351,7 @@
       // ================================================================
       var API_CONFIG = {
         mode: 'placeholder', // 接通后端后改为 'live'
-        endpoint: 'https://api.aijiacha.example.com/v1/subscribe',
+        endpoint: '（订阅接口即将开通）',
         storageKey: 'aijiacha-subscribe-demo'
       };
 
@@ -431,7 +431,7 @@
           }
 
           if (!agreeBox.checked) {
-            setErr('请先勾选同意隐私说明（占位）与双重确认机制。');
+            setErr('请先勾选同意隐私说明与双重确认机制。');
             agreeBox.focus();
             return;
           }

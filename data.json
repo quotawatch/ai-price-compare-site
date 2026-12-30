@@ -3,7 +3,7 @@
     "siteName": "AI价差",
     "siteSubtitle": "海外 AI 会员官方比价站",
     "tagline": "聚合海外 AI 会员官方价格、网页版 vs 苹果内购价差、官方优惠与额度重置动态",
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "usdToCnyRate": 7.25,
     "officialOnlyNotice": "仅收录官方直购与正规应用商店价格，不出现代充、成品号、共享号、卡密。"
   },
@@ -53,9 +53,9 @@
       "code": "6PB1R2",
       "rule": "加入 48 小时内在设置里兑换",
       "description": "复制专属邀请码 6PB1R2，注册并加入 Muse 后 48 小时内前往「设置」页兑换，即可激活官方新成员邀请权益。",
-      "ctaText": "前往 Muse 官网（推广位占位）",
-      "url": "https://example.com/partner/muse?invite=6PB1R2",
-      "isPlaceholderUrl": true
+      "ctaText": "前往 Muse 官网",
+      "url": "https://muse.ai/join",
+      "isPlaceholderUrl": false
     },
     "partnerSlots": [
       {
@@ -66,25 +66,7 @@
         "ctaText": "复制 6PB1R2",
         "action": "copy",
         "copyValue": "6PB1R2",
-        "url": "https://example.com/partner/muse?invite=6PB1R2"
-      },
-      {
-        "id": "partner-official-tools",
-        "badge": "推广链接位占位",
-        "title": "正规海外订阅支付 / 云服务返佣位",
-        "description": "预留给合规银行外币卡、官方云平台或开发者工具 Affiliate 链接（严禁代充、黑卡与成品号）。",
-        "ctaText": "配置推广链接",
-        "action": "link",
-        "url": "https://example.com/partner/slot-payment-tools"
-      },
-      {
-        "id": "partner-brand-collab",
-        "badge": "推广链接位占位",
-        "title": "AI 厂商官方首发优惠 / 教育通道合作位",
-        "description": "预留给官方限时活动页、学生认证福利或年度订阅专属合作直链，可在 data.json 中一键替换。",
-        "ctaText": "查看合作说明",
-        "action": "link",
-        "url": "https://example.com/partner/slot-official-promo"
+        "url": "https://muse.ai/join"
       }
     ]
   },
@@ -133,6 +115,51 @@
       "sourceName": "OpenAI 官方发布页",
       "sourceUrl": "https://openai.com/news/",
       "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "quota-codex-reset-20261229",
+      "type": "reset",
+      "typeLabel": "额度重置",
+      "service": "OpenAI ChatGPT / Codex",
+      "category": "ChatGPT",
+      "status": "active",
+      "statusLabel": "已重置",
+      "title": "Codex 美西12月29日再重置",
+      "summary": "OpenAI假期连续重置，美西2026-12-29再重置一次，自动到账、不用手动领取，只回满到100%、不叠加。",
+      "effectiveWindow": "美西 2026-12-29 起生效",
+      "sourceName": "OpenAI 官方动态",
+      "sourceUrl": "https://openai.com/news/",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "quota-perplexity-credits-2027",
+      "type": "boost",
+      "typeLabel": "限时加量",
+      "service": "Perplexity",
+      "category": "Perplexity",
+      "status": "active",
+      "statusLabel": "加量进行中",
+      "title": "Perplexity 假期送 100,000 credits",
+      "summary": "付费Pro/Max在桌面端和CLI跑Computer任务可用，自动到账，北京时间2027-01-03 15:59到期。",
+      "effectiveWindow": "截至北京时间 2027-01-03 15:59",
+      "sourceName": "Perplexity 官方动态",
+      "sourceUrl": "https://www.perplexity.ai/hub",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "quota-grok-bot-double-2027",
+      "type": "double",
+      "typeLabel": "周限额翻倍",
+      "service": "Grok Bot",
+      "category": "Grok",
+      "status": "active",
+      "statusLabel": "翻倍进行中",
+      "title": "Grok Bot 周限额翻倍",
+      "summary": "个人Premium/Super/Ultra自动生效，是周上限翻倍不是重置，至2027-01-04。",
+      "effectiveWindow": "截至 2027-01-04",
+      "sourceName": "xAI 官方动态",
+      "sourceUrl": "https://x.ai/news",
+      "verifiedAt": "2026-12-30"
     }
   ],
   "deals": [
